@@ -1,0 +1,11 @@
+[project]
+name = "chinaciv"
+version = "0.1.0"
+description = "A Civilization-style visualizer of the cities and provinces of China"
+requires-python = ">=3.11"
+dependencies = [
+    "pillow>=13.0.0",
+]  # the pipeline is standard library only, except Pillow (the city share cards)
+
+[tool.uv]
+package = false

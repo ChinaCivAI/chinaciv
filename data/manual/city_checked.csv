@@ -1,0 +1,372 @@
+# 最近核对: the day a city's CURRENT economy figures (the row its page leads with) were wired after a re-read.
+# code,checked_on,batch  (batch = the name of the city-economy file that supplies that newest row)
+#
+# Rules
+# - A row is written only from evidence that the batch was re-read against the saved originals and wired on that day:
+#   data/changelog.csv. A city without such evidence gets no row.
+# - The date is the day of that re-read and wiring, not the day of a publish and not the build date.
+# - A row counts only while its batch is still the file that supplies the city's newest record (pipeline/build/city_checked.py,
+#   `effective`). If a newer file replaces the city's row, the date disappears from the page until a row for the new batch is added.
+# - At each future wiring, after the re-read:
+#     cd civ && uv run python tools/city_checked.py add <file name> --date YYYY-MM-DD --evidence "<where it is recorded>"
+#   (it adds a row for every city whose newest record comes from that file and replaces any older row of those cities).
+# - `uv run python tools/city_checked.py report` counts dated and undated cities. The test suite fails if a page shows a date this file does not hold.
+# - Not dated on purpose: web_city_latest_gd_2024.csv (no explicit full re-read recorded). The four direct-controlled municipalities
+#   have a city-economy row (web_city_latest_muni_2025.csv) since 8 Dec 2026 and are dated like any city.
+code,checked_on,batch
+# qwen_city_gdp_v11.csv: V11 wired and corrected 5 Dec: two re-reads, 205 of 205 cells match
+370400,2026-12-05,qwen_city_gdp_v11.csv
+370700,2026-12-05,qwen_city_gdp_v11.csv
+371400,2026-12-05,qwen_city_gdp_v11.csv
+371700,2026-12-05,qwen_city_gdp_v11.csv
+# web_city_gdp_v1.csv: v1.4 5 Dec: every filled cell re-read against the source
+510800,2026-12-05,web_city_gdp_v1.csv
+# web_city_gdp_v3.csv: v1.7 5 Dec: re-read cell by cell
+130200,2026-12-05,web_city_gdp_v3.csv
+130300,2026-12-05,web_city_gdp_v3.csv
+130500,2026-12-05,web_city_gdp_v3.csv
+130600,2026-12-05,web_city_gdp_v3.csv
+130700,2026-12-05,web_city_gdp_v3.csv
+131000,2026-12-05,web_city_gdp_v3.csv
+140600,2026-12-05,web_city_gdp_v3.csv
+150300,2026-12-05,web_city_gdp_v3.csv
+150500,2026-12-05,web_city_gdp_v3.csv
+152900,2026-12-05,web_city_gdp_v3.csv
+450300,2026-12-05,web_city_gdp_v3.csv
+450500,2026-12-05,web_city_gdp_v3.csv
+450700,2026-12-05,web_city_gdp_v3.csv
+451000,2026-12-05,web_city_gdp_v3.csv
+451100,2026-12-05,web_city_gdp_v3.csv
+451300,2026-12-05,web_city_gdp_v3.csv
+451400,2026-12-05,web_city_gdp_v3.csv
+533100,2026-12-05,web_city_gdp_v3.csv
+640400,2026-12-05,web_city_gdp_v3.csv
+654000,2026-12-05,web_city_gdp_v3.csv
+# web_city_gdp_v4.csv: v1.7 5 Dec: re-read independently, 0 disagreements
+620100,2026-12-05,web_city_gdp_v4.csv
+# web_city_gdp_v5.csv: v1.9 5 Dec: second read, all cells agree
+653200,2026-12-05,web_city_gdp_v5.csv
+# web_city_latest_v7.csv: v1.13 5 Dec: all re-read against saved files
+140800,2026-12-05,web_city_latest_v7.csv
+340200,2026-12-05,web_city_latest_v7.csv
+340700,2026-12-05,web_city_latest_v7.csv
+341300,2026-12-05,web_city_latest_v7.csv
+341500,2026-12-05,web_city_latest_v7.csv
+341800,2026-12-05,web_city_latest_v7.csv
+350100,2026-12-05,web_city_latest_v7.csv
+350200,2026-12-05,web_city_latest_v7.csv
+350300,2026-12-05,web_city_latest_v7.csv
+350400,2026-12-05,web_city_latest_v7.csv
+350500,2026-12-05,web_city_latest_v7.csv
+350600,2026-12-05,web_city_latest_v7.csv
+350700,2026-12-05,web_city_latest_v7.csv
+350800,2026-12-05,web_city_latest_v7.csv
+350900,2026-12-05,web_city_latest_v7.csv
+410200,2026-12-05,web_city_latest_v7.csv
+410600,2026-12-05,web_city_latest_v7.csv
+410800,2026-12-05,web_city_latest_v7.csv
+411100,2026-12-05,web_city_latest_v7.csv
+411500,2026-12-05,web_city_latest_v7.csv
+# web_city_latest_ln_2024.csv: v1.18 6 Dec: each cell checked against the yearbook table
+211000,2026-12-06,web_city_latest_ln_2024.csv
+# web_city_latest_hlj_2024.csv: v1.18 6 Dec: each cell checked against the yearbook table
+230900,2026-12-06,web_city_latest_hlj_2024.csv
+# web_city_latest_hb_2025.csv: v1.19 6 Dec: checker notes and review of 74 figures
+420100,2026-12-06,web_city_latest_hb_2025.csv
+420200,2026-12-06,web_city_latest_hb_2025.csv
+420300,2026-12-06,web_city_latest_hb_2025.csv
+420500,2026-12-06,web_city_latest_hb_2025.csv
+420600,2026-12-06,web_city_latest_hb_2025.csv
+420700,2026-12-06,web_city_latest_hb_2025.csv
+420800,2026-12-06,web_city_latest_hb_2025.csv
+420900,2026-12-06,web_city_latest_hb_2025.csv
+421000,2026-12-06,web_city_latest_hb_2025.csv
+421100,2026-12-06,web_city_latest_hb_2025.csv
+421200,2026-12-06,web_city_latest_hb_2025.csv
+421300,2026-12-06,web_city_latest_hb_2025.csv
+422800,2026-12-06,web_city_latest_hb_2025.csv
+# web_city_latest_v26c_2025.csv: v1.19 6 Dec: checker notes and review of 74 figures
+130100,2026-12-06,web_city_latest_v26c_2025.csv
+410100,2026-12-06,web_city_latest_v26c_2025.csv
+410300,2026-12-06,web_city_latest_v26c_2025.csv
+411300,2026-12-06,web_city_latest_v26c_2025.csv
+510400,2026-12-06,web_city_latest_v26c_2025.csv
+610300,2026-12-06,web_city_latest_v26c_2025.csv
+610900,2026-12-06,web_city_latest_v26c_2025.csv
+# web_city_latest_v27_2025.csv: v1.20 6 Dec: re-read cell by cell
+370100,2026-12-06,web_city_latest_v27_2025.csv
+371300,2026-12-06,web_city_latest_v27_2025.csv
+441900,2026-12-06,web_city_latest_v27_2025.csv
+# web_city_latest_v28v29_2025.csv: v1.23 6 Dec: every cell re-read against the saved source
+150100,2026-12-06,web_city_latest_v28v29_2025.csv
+150200,2026-12-06,web_city_latest_v28v29_2025.csv
+150600,2026-12-06,web_city_latest_v28v29_2025.csv
+210100,2026-12-06,web_city_latest_v28v29_2025.csv
+210200,2026-12-06,web_city_latest_v28v29_2025.csv
+320100,2026-12-06,web_city_latest_v28v29_2025.csv
+320500,2026-12-06,web_city_latest_v28v29_2025.csv
+320700,2026-12-06,web_city_latest_v28v29_2025.csv
+320800,2026-12-06,web_city_latest_v28v29_2025.csv
+320900,2026-12-06,web_city_latest_v28v29_2025.csv
+330100,2026-12-06,web_city_latest_v28v29_2025.csv
+330200,2026-12-06,web_city_latest_v28v29_2025.csv
+330500,2026-12-06,web_city_latest_v28v29_2025.csv
+360400,2026-12-06,web_city_latest_v28v29_2025.csv
+360700,2026-12-06,web_city_latest_v28v29_2025.csv
+370300,2026-12-06,web_city_latest_v28v29_2025.csv
+370500,2026-12-06,web_city_latest_v28v29_2025.csv
+370900,2026-12-06,web_city_latest_v28v29_2025.csv
+371000,2026-12-06,web_city_latest_v28v29_2025.csv
+411600,2026-12-06,web_city_latest_v28v29_2025.csv
+430200,2026-12-06,web_city_latest_v28v29_2025.csv
+430300,2026-12-06,web_city_latest_v28v29_2025.csv
+430400,2026-12-06,web_city_latest_v28v29_2025.csv
+430500,2026-12-06,web_city_latest_v28v29_2025.csv
+430600,2026-12-06,web_city_latest_v28v29_2025.csv
+430700,2026-12-06,web_city_latest_v28v29_2025.csv
+431000,2026-12-06,web_city_latest_v28v29_2025.csv
+440100,2026-12-06,web_city_latest_v28v29_2025.csv
+440300,2026-12-06,web_city_latest_v28v29_2025.csv
+440500,2026-12-06,web_city_latest_v28v29_2025.csv
+440700,2026-12-06,web_city_latest_v28v29_2025.csv
+# web_city_latest_v31_2025.csv: v1.23 6 Dec: every cell re-read, then reviewed
+220100,2026-12-06,web_city_latest_v31_2025.csv
+410700,2026-12-06,web_city_latest_v31_2025.csv
+440800,2026-12-06,web_city_latest_v31_2025.csv
+650100,2026-12-06,web_city_latest_v31_2025.csv
+# web_city_latest_k1_2025.csv: v1.23 addendum 6 Dec: re-read against the official page
+511300,2026-12-06,web_city_latest_k1_2025.csv
+# web_city_latest_v33_2025.csv: v1.23 addendum 6 Dec: each cell re-read against the saved source
+150400,2026-12-06,web_city_latest_v33_2025.csv
+220200,2026-12-06,web_city_latest_v33_2025.csv
+430900,2026-12-06,web_city_latest_v33_2025.csv
+431100,2026-12-06,web_city_latest_v33_2025.csv
+431200,2026-12-06,web_city_latest_v33_2025.csv
+431300,2026-12-06,web_city_latest_v33_2025.csv
+440200,2026-12-06,web_city_latest_v33_2025.csv
+441500,2026-12-06,web_city_latest_v33_2025.csv
+# web_city_latest_k1a_2025.csv: v1.23 addendum 6 Dec: each cell re-read against the saved source
+450200,2026-12-06,web_city_latest_k1a_2025.csv
+510700,2026-12-06,web_city_latest_k1a_2025.csv
+520100,2026-12-06,web_city_latest_k1a_2025.csv
+520300,2026-12-06,web_city_latest_k1a_2025.csv
+530100,2026-12-06,web_city_latest_k1a_2025.csv
+# web_city_latest_v34_2025.csv: v1.23 addendum 6 Dec: every cell re-read blind
+150800,2026-12-06,web_city_latest_v34_2025.csv
+152500,2026-12-06,web_city_latest_v34_2025.csv
+211400,2026-12-06,web_city_latest_v34_2025.csv
+430800,2026-12-06,web_city_latest_v34_2025.csv
+433100,2026-12-06,web_city_latest_v34_2025.csv
+441600,2026-12-06,web_city_latest_v34_2025.csv
+445300,2026-12-06,web_city_latest_v34_2025.csv
+460200,2026-12-06,web_city_latest_v34_2025.csv
+540100,2026-12-06,web_city_latest_v34_2025.csv
+620800,2026-12-06,web_city_latest_v34_2025.csv
+# web_city_latest_k1k4_2025.csv: 7 Dec: K1B to K4D wired after a blind re-read
+130400,2026-12-07,web_city_latest_k1k4_2025.csv
+130800,2026-12-07,web_city_latest_k1k4_2025.csv
+131100,2026-12-07,web_city_latest_k1k4_2025.csv
+140500,2026-12-07,web_city_latest_k1k4_2025.csv
+140700,2026-12-07,web_city_latest_k1k4_2025.csv
+141100,2026-12-07,web_city_latest_k1k4_2025.csv
+150700,2026-12-07,web_city_latest_k1k4_2025.csv
+210700,2026-12-07,web_city_latest_k1k4_2025.csv
+210800,2026-12-07,web_city_latest_k1k4_2025.csv
+211100,2026-12-07,web_city_latest_k1k4_2025.csv
+211300,2026-12-07,web_city_latest_k1k4_2025.csv
+220300,2026-12-07,web_city_latest_k1k4_2025.csv
+220400,2026-12-07,web_city_latest_k1k4_2025.csv
+220500,2026-12-07,web_city_latest_k1k4_2025.csv
+220600,2026-12-07,web_city_latest_k1k4_2025.csv
+220700,2026-12-07,web_city_latest_k1k4_2025.csv
+220800,2026-12-07,web_city_latest_k1k4_2025.csv
+222400,2026-12-07,web_city_latest_k1k4_2025.csv
+230200,2026-12-07,web_city_latest_k1k4_2025.csv
+230300,2026-12-07,web_city_latest_k1k4_2025.csv
+230400,2026-12-07,web_city_latest_k1k4_2025.csv
+230700,2026-12-07,web_city_latest_k1k4_2025.csv
+230800,2026-12-07,web_city_latest_k1k4_2025.csv
+231000,2026-12-07,web_city_latest_k1k4_2025.csv
+231100,2026-12-07,web_city_latest_k1k4_2025.csv
+231200,2026-12-07,web_city_latest_k1k4_2025.csv
+232700,2026-12-07,web_city_latest_k1k4_2025.csv
+320200,2026-12-07,web_city_latest_k1k4_2025.csv
+321100,2026-12-07,web_city_latest_k1k4_2025.csv
+321200,2026-12-07,web_city_latest_k1k4_2025.csv
+330400,2026-12-07,web_city_latest_k1k4_2025.csv
+330700,2026-12-07,web_city_latest_k1k4_2025.csv
+331000,2026-12-07,web_city_latest_k1k4_2025.csv
+340800,2026-12-07,web_city_latest_k1k4_2025.csv
+341200,2026-12-07,web_city_latest_k1k4_2025.csv
+360100,2026-12-07,web_city_latest_k1k4_2025.csv
+360900,2026-12-07,web_city_latest_k1k4_2025.csv
+361100,2026-12-07,web_city_latest_k1k4_2025.csv
+370800,2026-12-07,web_city_latest_k1k4_2025.csv
+410400,2026-12-07,web_city_latest_k1k4_2025.csv
+411000,2026-12-07,web_city_latest_k1k4_2025.csv
+411200,2026-12-07,web_city_latest_k1k4_2025.csv
+411400,2026-12-07,web_city_latest_k1k4_2025.csv
+411700,2026-12-07,web_city_latest_k1k4_2025.csv
+430100,2026-12-07,web_city_latest_k1k4_2025.csv
+441200,2026-12-07,web_city_latest_k1k4_2025.csv
+441300,2026-12-07,web_city_latest_k1k4_2025.csv
+441700,2026-12-07,web_city_latest_k1k4_2025.csv
+442000,2026-12-07,web_city_latest_k1k4_2025.csv
+450100,2026-12-07,web_city_latest_k1k4_2025.csv
+450800,2026-12-07,web_city_latest_k1k4_2025.csv
+450900,2026-12-07,web_city_latest_k1k4_2025.csv
+510100,2026-12-07,web_city_latest_k1k4_2025.csv
+510300,2026-12-07,web_city_latest_k1k4_2025.csv
+520200,2026-12-07,web_city_latest_k1k4_2025.csv
+520600,2026-12-07,web_city_latest_k1k4_2025.csv
+522300,2026-12-07,web_city_latest_k1k4_2025.csv
+522700,2026-12-07,web_city_latest_k1k4_2025.csv
+530400,2026-12-07,web_city_latest_k1k4_2025.csv
+530500,2026-12-07,web_city_latest_k1k4_2025.csv
+530600,2026-12-07,web_city_latest_k1k4_2025.csv
+530800,2026-12-07,web_city_latest_k1k4_2025.csv
+530900,2026-12-07,web_city_latest_k1k4_2025.csv
+532300,2026-12-07,web_city_latest_k1k4_2025.csv
+532600,2026-12-07,web_city_latest_k1k4_2025.csv
+532800,2026-12-07,web_city_latest_k1k4_2025.csv
+532900,2026-12-07,web_city_latest_k1k4_2025.csv
+610800,2026-12-07,web_city_latest_k1k4_2025.csv
+620400,2026-12-07,web_city_latest_k1k4_2025.csv
+620600,2026-12-07,web_city_latest_k1k4_2025.csv
+620700,2026-12-07,web_city_latest_k1k4_2025.csv
+620900,2026-12-07,web_city_latest_k1k4_2025.csv
+632500,2026-12-07,web_city_latest_k1k4_2025.csv
+650200,2026-12-07,web_city_latest_k1k4_2025.csv
+650400,2026-12-07,web_city_latest_k1k4_2025.csv
+650500,2026-12-07,web_city_latest_k1k4_2025.csv
+654200,2026-12-07,web_city_latest_k1k4_2025.csv
+# web_city_base_k3_2023.csv: 7 Dec: K1B to K4D wired after a blind re-read
+140900,2026-12-07,web_city_base_k3_2023.csv
+340100,2026-12-07,web_city_base_k3_2023.csv
+341600,2026-12-07,web_city_base_k3_2023.csv
+# web_city_latest_k5_2025.csv: 7 Dec: re-read against the saved original, 7 Dec
+130900,2026-12-07,web_city_latest_k5_2025.csv
+140200,2026-12-07,web_city_latest_k5_2025.csv
+140300,2026-12-07,web_city_latest_k5_2025.csv
+150900,2026-12-07,web_city_latest_k5_2025.csv
+152200,2026-12-07,web_city_latest_k5_2025.csv
+210300,2026-12-07,web_city_latest_k5_2025.csv
+210500,2026-12-07,web_city_latest_k5_2025.csv
+210600,2026-12-07,web_city_latest_k5_2025.csv
+210900,2026-12-07,web_city_latest_k5_2025.csv
+211200,2026-12-07,web_city_latest_k5_2025.csv
+320300,2026-12-07,web_city_latest_k5_2025.csv
+320400,2026-12-07,web_city_latest_k5_2025.csv
+320600,2026-12-07,web_city_latest_k5_2025.csv
+321000,2026-12-07,web_city_latest_k5_2025.csv
+321300,2026-12-07,web_city_latest_k5_2025.csv
+330300,2026-12-07,web_city_latest_k5_2025.csv
+330600,2026-12-07,web_city_latest_k5_2025.csv
+330800,2026-12-07,web_city_latest_k5_2025.csv
+330900,2026-12-07,web_city_latest_k5_2025.csv
+331100,2026-12-07,web_city_latest_k5_2025.csv
+340400,2026-12-07,web_city_latest_k5_2025.csv
+340500,2026-12-07,web_city_latest_k5_2025.csv
+340600,2026-12-07,web_city_latest_k5_2025.csv
+341000,2026-12-07,web_city_latest_k5_2025.csv
+341700,2026-12-07,web_city_latest_k5_2025.csv
+360200,2026-12-07,web_city_latest_k5_2025.csv
+360300,2026-12-07,web_city_latest_k5_2025.csv
+360500,2026-12-07,web_city_latest_k5_2025.csv
+360600,2026-12-07,web_city_latest_k5_2025.csv
+360800,2026-12-07,web_city_latest_k5_2025.csv
+361000,2026-12-07,web_city_latest_k5_2025.csv
+370600,2026-12-07,web_city_latest_k5_2025.csv
+371100,2026-12-07,web_city_latest_k5_2025.csv
+371500,2026-12-07,web_city_latest_k5_2025.csv
+410500,2026-12-07,web_city_latest_k5_2025.csv
+410900,2026-12-07,web_city_latest_k5_2025.csv
+440400,2026-12-07,web_city_latest_k5_2025.csv
+440600,2026-12-07,web_city_latest_k5_2025.csv
+445100,2026-12-07,web_city_latest_k5_2025.csv
+450600,2026-12-07,web_city_latest_k5_2025.csv
+510500,2026-12-07,web_city_latest_k5_2025.csv
+510600,2026-12-07,web_city_latest_k5_2025.csv
+510900,2026-12-07,web_city_latest_k5_2025.csv
+511000,2026-12-07,web_city_latest_k5_2025.csv
+511100,2026-12-07,web_city_latest_k5_2025.csv
+511400,2026-12-07,web_city_latest_k5_2025.csv
+511600,2026-12-07,web_city_latest_k5_2025.csv
+511700,2026-12-07,web_city_latest_k5_2025.csv
+511800,2026-12-07,web_city_latest_k5_2025.csv
+511900,2026-12-07,web_city_latest_k5_2025.csv
+512000,2026-12-07,web_city_latest_k5_2025.csv
+513200,2026-12-07,web_city_latest_k5_2025.csv
+513300,2026-12-07,web_city_latest_k5_2025.csv
+513400,2026-12-07,web_city_latest_k5_2025.csv
+520400,2026-12-07,web_city_latest_k5_2025.csv
+522600,2026-12-07,web_city_latest_k5_2025.csv
+530300,2026-12-07,web_city_latest_k5_2025.csv
+530700,2026-12-07,web_city_latest_k5_2025.csv
+532500,2026-12-07,web_city_latest_k5_2025.csv
+533300,2026-12-07,web_city_latest_k5_2025.csv
+540400,2026-12-07,web_city_latest_k5_2025.csv
+540500,2026-12-07,web_city_latest_k5_2025.csv
+610100,2026-12-07,web_city_latest_k5_2025.csv
+610400,2026-12-07,web_city_latest_k5_2025.csv
+610500,2026-12-07,web_city_latest_k5_2025.csv
+610600,2026-12-07,web_city_latest_k5_2025.csv
+611000,2026-12-07,web_city_latest_k5_2025.csv
+620200,2026-12-07,web_city_latest_k5_2025.csv
+620300,2026-12-07,web_city_latest_k5_2025.csv
+620500,2026-12-07,web_city_latest_k5_2025.csv
+621000,2026-12-07,web_city_latest_k5_2025.csv
+621100,2026-12-07,web_city_latest_k5_2025.csv
+621200,2026-12-07,web_city_latest_k5_2025.csv
+622900,2026-12-07,web_city_latest_k5_2025.csv
+630200,2026-12-07,web_city_latest_k5_2025.csv
+632200,2026-12-07,web_city_latest_k5_2025.csv
+632700,2026-12-07,web_city_latest_k5_2025.csv
+640100,2026-12-07,web_city_latest_k5_2025.csv
+640200,2026-12-07,web_city_latest_k5_2025.csv
+640300,2026-12-07,web_city_latest_k5_2025.csv
+640500,2026-12-07,web_city_latest_k5_2025.csv
+652700,2026-12-07,web_city_latest_k5_2025.csv
+652800,2026-12-07,web_city_latest_k5_2025.csv
+653000,2026-12-07,web_city_latest_k5_2025.csv
+653100,2026-12-07,web_city_latest_k5_2025.csv
+654300,2026-12-07,web_city_latest_k5_2025.csv
+# web_city_base_k5_2023.csv: 7 Dec: re-read against the saved original, 7 Dec
+340300,2026-12-07,web_city_base_k5_2023.csv
+341100,2026-12-07,web_city_base_k5_2023.csv
+# web_city_base_k7_2023.csv: 7 Dec afternoon: K7 blind re-read
+140400,2026-12-07,web_city_base_k7_2023.csv
+610200,2026-12-07,web_city_base_k7_2023.csv
+632300,2026-12-07,web_city_base_k7_2023.csv
+632600,2026-12-07,web_city_base_k7_2023.csv
+# web_city_latest_k7_2025.csv: 7 Dec afternoon: K7 blind re-read
+230500,2026-12-07,web_city_latest_k7_2025.csv
+370200,2026-12-07,web_city_latest_k7_2025.csv
+371600,2026-12-07,web_city_latest_k7_2025.csv
+450400,2026-12-07,web_city_latest_k7_2025.csv
+451200,2026-12-07,web_city_latest_k7_2025.csv
+623000,2026-12-07,web_city_latest_k7_2025.csv
+630100,2026-12-07,web_city_latest_k7_2025.csv
+# web_city_base_k13_2023.csv: 7 Dec evening: K13 city-years re-read against the saved originals
+140100,2026-12-07,web_city_base_k13_2023.csv
+632800,2026-12-07,web_city_base_k13_2023.csv
+# web_city_latest_k13_2025.csv: 7 Dec evening: K13 city-years re-read against the saved originals
+210400,2026-12-07,web_city_latest_k13_2025.csv
+230100,2026-12-07,web_city_latest_k13_2025.csv
+230600,2026-12-07,web_city_latest_k13_2025.csv
+511500,2026-12-07,web_city_latest_k13_2025.csv
+520500,2026-12-07,web_city_latest_k13_2025.csv
+540300,2026-12-07,web_city_latest_k13_2025.csv
+652300,2026-12-07,web_city_latest_k13_2025.csv
+652900,2026-12-07,web_city_latest_k13_2025.csv
+# web_city_latest_muni_2025.csv: 8 Dec: 北京, 上海 saved bulletin texts 5 Dec; 天津, 重庆 saved 7 Dec, re-read against the saved originals
+110000,2026-12-05,web_city_latest_muni_2025.csv
+120000,2026-12-07,web_city_latest_muni_2025.csv
+310000,2026-12-05,web_city_latest_muni_2025.csv
+500000,2026-12-07,web_city_latest_muni_2025.csv
+# web_city_latest_k15_2025.csv: 8 Dec: blind re-read against saved originals
+460100,2026-12-08,web_city_latest_k15_2025.csv
+460400,2026-12-08,web_city_latest_k15_2025.csv
+533400,2026-12-08,web_city_latest_k15_2025.csv
+# web_city_latest_rescue_2025.csv: 8 Dec: audited by eye against saved page images
+610700,2026-12-08,web_city_latest_rescue_2025.csv

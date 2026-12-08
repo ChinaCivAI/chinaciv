@@ -1,0 +1,341 @@
+code,name_full,name_short,type,province,province_code,is_provincial_capital,lat,lon,geonames_id,feature_code,geonames_population,match_quality,note
+110000,北京市,北京,直辖市,北京市,110000,yes,39.9075,116.39723,1816670,PPLC,18960744,exact,
+120000,天津市,天津,直辖市,天津市,120000,yes,39.14222,117.17667,1792947,PPLA,13866009,exact,
+130100,石家庄市,石家庄,地级市,河北省,130000,yes,38.04139,114.47861,1795270,PPLA,5758403,exact,
+130200,唐山市,唐山,地级市,河北省,130000,no,39.64381,118.18319,1793346,PPLA2,3372102,exact,
+130300,秦皇岛市,秦皇岛,地级市,河北省,130000,no,39.94104,119.58936,1797595,PPLA2,759718,exact,
+130400,邯郸市,邯郸,地级市,河北省,130000,no,36.60999,114.48764,1808963,PPLA2,1358318,exact,
+130500,邢台市,邢台,地级市,河北省,130000,no,37.06217,114.49272,1788927,PPLA2,798770,exact,
+130600,保定市,保定,地级市,河北省,130000,no,38.87288,115.46246,1816971,PPLA2,2739887,exact,
+130700,张家口市,张家口,地级市,河北省,130000,no,40.78341,114.87139,2033196,PPLA2,692602,exact,SANITY: NEAREST same-province matched city is 210 km away (>150)
+130800,承德市,承德,地级市,河北省,130000,no,40.9519,117.95883,2038087,PPL,920395,exact,feature PPL chosen by population (no PPLC/PPLA/PPLA2 candidate)
+130900,沧州市,沧州,地级市,河北省,130000,no,38.31124,116.85334,1816080,PPLA2,527681,exact,
+131000,廊坊市,廊坊,地级市,河北省,130000,no,39.52079,116.71471,1804540,PPLA2,868066,exact,
+131100,衡水市,衡水,地级市,河北省,130000,no,37.73908,115.68348,1808392,PPLA2,522147,exact,
+140100,太原市,太原,地级市,山西省,140000,yes,37.86944,112.56028,1793511,PPLA,5305061,exact,
+140200,大同市,大同,地级市,山西省,140000,no,40.09361,113.29139,2037799,PPL,3105591,exact,feature PPL chosen by population (no PPLC/PPLA/PPLA2 candidate)
+140300,阳泉市,阳泉,地级市,山西省,140000,no,37.8575,113.56333,1787351,PPLA2,731228,exact,
+140400,长治市,长治,地级市,山西省,140000,no,36.18389,113.10528,1808956,PPLA2,1214940,exact,
+140500,晋城市,晋城,地级市,山西省,140000,no,35.50222,112.83278,1805741,PPLA2,476945,exact,
+140600,朔州市,朔州,地级市,山西省,140000,no,39.31583,112.4225,1794328,PPLA2,433700,exact,
+140700,晋中市,晋中,地级市,山西省,140000,no,37.68403,112.75471,10942283,PPLA2,1226617,exact,
+140800,运城市,运城,地级市,山西省,140000,no,35.02306,110.99278,1785738,PPLA2,680036,exact,
+140900,忻州市,忻州,地级市,山西省,140000,no,38.40917,112.73333,1788450,PPLA2,544683,exact,
+141000,临汾市,临汾,地级市,山西省,140000,no,36.08889,111.51889,1803567,PPL,959198,exact,feature PPL chosen by population (no PPLC/PPLA/PPLA2 candidate)
+141100,吕梁市,吕梁,地级市,山西省,140000,no,37.5192,111.14436,13512505,PPLA2,3346500,exact,
+150100,呼和浩特市,呼和浩特,地级市,内蒙古自治区,150000,yes,40.81056,111.65222,2036892,PPLA,3446100,exact,
+150200,包头市,包头,地级市,内蒙古自治区,150000,no,40.6516,109.84389,2038432,PPL,2761700,exact,feature PPL chosen by population (no PPLC/PPLA/PPLA2 candidate)
+150300,乌海市,乌海,地级市,内蒙古自治区,150000,no,39.68442,106.81583,1791249,PPLA2,218427,exact,
+150400,赤峰市,赤峰,地级市,内蒙古自治区,150000,no,42.26833,118.96361,2038067,PPLA2,346654,exact,SANITY: NEAREST same-province matched city is 299 km away (>150)
+150500,通辽市,通辽,地级市,内蒙古自治区,150000,no,43.6125,122.26528,2034400,PPLA2,261110,exact,SANITY: NEAREST same-province matched city is 275 km away (>150)
+150600,鄂尔多斯市,鄂尔多斯,地级市,内蒙古自治区,150000,no,39.6086,109.78157,8347664,PPL,2153638,exact,feature PPL chosen by population (no PPLC/PPLA/PPLA2 candidate)
+150700,呼伦贝尔市,呼伦贝尔,地级市,内蒙古自治区,150000,no,49.21141,119.75582,12548253,PPLA2,349400,exact,SANITY: NEAREST same-province matched city is 389 km away (>150)
+150800,巴彦淖尔市,巴彦淖尔,地级市,内蒙古自治区,150000,no,40.74143,107.38599,11838258,PPL,1760000,exact,feature PPL chosen by population (no PPLC/PPLA/PPLA2 candidate)
+150900,乌兰察布市,乌兰察布,地级市,内蒙古自治区,150000,no,40.993,113.133,8335361,PPLA2,550231,exact,
+152200,兴安盟,兴安,盟,内蒙古自治区,150000,no,46.08333,122.08333,2034312,PPL,265600,manual-rule,SANITY: NEAREST same-province matched city is 275 km away (>150) | feature PPL chosen by population (no PPLC/PPLA/PPLA2 candidate) | seat searched by hanzi name 乌兰浩特
+152500,锡林郭勒盟,锡林郭勒,盟,内蒙古自治区,150000,no,43.93889,116.07021,8054802,PPLA2,349953,manual-rule,"SANITY: NEAREST same-province matched city is 299 km away (>150) | seat searched by hanzi name 锡林浩特 | alternatives: 2033824 Xilin Hot PPL (43.967,116.033) pop 213000"
+152900,阿拉善盟,阿拉善,盟,内蒙古自治区,150000,no,38.83861,105.66861,1816821,PPLA3,94445,manual-rule,DOUBT: not seat-level and population under 100k | feature PPLA3 chosen by population (no PPLC/PPLA/PPLA2 candidate) | seat searched by hanzi name 巴彦浩特
+210100,沈阳市,沈阳,地级市,辽宁省,210000,yes,41.79222,123.43278,2034937,PPLA,9070093,exact,
+210200,大连市,大连,地级市,辽宁省,210000,no,38.91222,121.60222,1814087,PPL,7450785,exact,SANITY: NEAREST same-province matched city is 202 km away (>150) | feature PPL chosen by population (no PPLC/PPLA/PPLA2 candidate)
+210300,鞍山市,鞍山,地级市,辽宁省,210000,no,41.12361,122.99,2038632,PPL,3325372,exact,feature PPL chosen by population (no PPLC/PPLA/PPLA2 candidate)
+210400,抚顺市,抚顺,地级市,辽宁省,210000,no,41.88669,123.94363,2037355,PPLA2,1400646,exact,
+210500,本溪市,本溪,地级市,辽宁省,210000,no,41.28861,123.765,2038300,PPL,865215,exact,"feature PPL chosen by population (no PPLC/PPLA/PPLA2 candidate) | alternatives: 2033934 Xiaoshi PPLA3 (41.297,124.121) pop 68994"
+210600,丹东市,丹东,地级市,辽宁省,210000,no,40.12917,124.39472,2037886,PPL,815858,exact,feature PPL chosen by population (no PPLC/PPLA/PPLA2 candidate)
+210700,锦州市,锦州,地级市,辽宁省,210000,no,41.10778,121.14167,2036427,PPL,1524362,exact,feature PPL chosen by population (no PPLC/PPLA/PPLA2 candidate)
+210800,营口市,营口,地级市,辽宁省,210000,no,40.66472,122.23176,2033370,PPLA2,591159,exact,
+210900,阜新市,阜新,地级市,辽宁省,210000,no,42.01556,121.65889,2037346,PPL,689050,exact,feature PPL chosen by population (no PPLC/PPLA/PPLA2 candidate)
+211000,辽阳市,辽阳,地级市,辽宁省,210000,no,41.27194,123.17306,2036113,PPL,687890,exact,feature PPL chosen by population (no PPLC/PPLA/PPLA2 candidate)
+211100,盘锦市,盘锦,地级市,辽宁省,210000,no,41.121,122.0739,10794003,PPLA2,1166481,exact,
+211200,铁岭市,铁岭,地级市,辽宁省,210000,no,42.29306,123.84139,2034439,PPL,459985,exact,feature PPL chosen by population (no PPLC/PPLA/PPLA2 candidate)
+211300,朝阳市,朝阳,地级市,辽宁省,210000,no,41.57028,120.45861,2038120,PPLA2,410005,exact,
+211400,葫芦岛市,葫芦岛,地级市,辽宁省,210000,no,40.75243,120.83552,2036662,PPLA2,944495,exact,
+220100,长春市,长春,地级市,吉林省,220000,yes,43.88,125.32278,2038180,PPLA,5691024,exact,
+220200,吉林市,吉林,地级市,吉林省,220000,no,43.84652,126.5608,2036502,PPLA2,1895865,exact,
+220300,四平市,四平,地级市,吉林省,220000,no,43.16143,124.37785,2034714,PPL,627957,exact,feature PPL chosen by population (no PPLC/PPLA/PPLA2 candidate)
+220400,辽源市,辽源,地级市,吉林省,220000,no,42.88545,125.1367,2036109,PPLA2,465249,exact,
+220500,通化市,通化,地级市,吉林省,220000,no,41.71972,125.92639,2034414,PPLA2,510000,exact,
+220600,白山市,白山,地级市,吉林省,220000,no,41.93853,126.41965,2038584,PPLA2,183880,exact,
+220700,松原市,松原,地级市,吉林省,220000,no,45.12902,124.82769,2035399,PPLA2,113611,exact,
+220800,白城市,白城,地级市,吉林省,220000,no,45.61751,122.83302,2038569,PPLA2,316970,exact,SANITY: NEAREST same-province matched city is 165 km away (>150)
+222400,延边朝鲜族自治州,延边,自治州,吉林省,220000,no,42.88825,129.50241,2033467,PPLA2,326957,manual-rule,SANITY: NEAREST same-province matched city is 261 km away (>150) | seat searched by hanzi name 延吉
+230100,哈尔滨市,哈尔滨,地级市,黑龙江省,230000,yes,45.75,126.65,2037013,PPLA,10009854,exact,
+230200,齐齐哈尔市,齐齐哈尔,地级市,黑龙江省,230000,no,47.33922,123.96154,2035265,PPLA2,882364,exact,
+230300,鸡西市,鸡西,地级市,黑龙江省,230000,no,45.29322,130.96217,2036389,PPLA2,403759,exact,
+230400,鹤岗市,鹤岗,地级市,黑龙江省,230000,no,47.34727,130.29033,2036986,PPLA2,743307,exact,
+230500,双鸭山市,双鸭山,地级市,黑龙江省,230000,no,46.67686,131.13273,2034786,PPLA2,600000,exact,
+230600,大庆市,大庆,地级市,黑龙江省,230000,no,46.58333,125.0,2037860,PPLA2,1604027,exact,
+230700,伊春市,伊春,地级市,黑龙江省,230000,no,47.72143,128.87529,2033413,PPL,155762,exact,feature PPL chosen by population (no PPLC/PPLA/PPLA2 candidate)
+230800,佳木斯市,佳木斯,地级市,黑龙江省,230000,no,46.79711,130.31118,2036581,PPLA2,549549,exact,
+230900,七台河市,七台河,地级市,黑龙江省,230000,no,45.768,130.9953,2035261,PPLA2,345033,exact,
+231000,牡丹江市,牡丹江,地级市,黑龙江省,230000,no,44.54804,129.62594,2035715,PPLA2,665915,exact,
+231100,黑河市,黑河,地级市,黑龙江省,230000,no,50.24413,127.49016,2036973,PPLA2,223832,exact,SANITY: NEAREST same-province matched city is 240 km away (>150)
+231200,绥化市,绥化,地级市,黑龙江省,230000,no,46.64814,126.96656,2034655,PPLA2,252245,exact,
+232700,大兴安岭地区,大兴安岭,地区,黑龙江省,230000,no,50.41667,124.11667,2036597,PPL,137105,manual-rule,"SANITY: NEAREST same-province matched city is 240 km away (>150) | feature PPL chosen by population (no PPLC/PPLA/PPLA2 candidate) | seat searched by hanzi name GeoNames id 2036597 (Jiagedaqi; Latin name only, no hanzi token) | GeoNames files this place under admin1 20 (Nei Mongol); its ADM3 Jiagedaqi District (2036597 area, 8740492) is admin1 08 (Heilongjiang), matching the MCA table. Seat is the district, not the GeoNames ADM2/PPLA2 'Daxing'anling' 12446699 at 52.33,124.71 (Tahe)."
+310000,上海市,上海,直辖市,上海市,310000,yes,31.22222,121.45806,1796236,PPLA,24874500,exact,
+320100,南京市,南京,地级市,江苏省,320000,yes,32.06167,118.77778,1799962,PPLA,9314685,exact,
+320200,无锡市,无锡,地级市,江苏省,320000,no,31.56887,120.28857,1790923,PPLA2,4396835,exact,
+320300,徐州市,徐州,地级市,江苏省,320000,no,34.20442,117.28386,10630003,PPLA2,1253991,exact,"alternatives: 1787824 Tongshan PPLA3 (34.180,117.157) pop 329661"
+320400,常州市,常州,地级市,江苏省,320000,no,31.77359,119.95401,1815456,PPLA2,3290918,exact,
+320500,苏州市,苏州,地级市,江苏省,320000,no,31.30408,120.59538,1886760,PPLA2,6715559,exact,
+320600,南通市,南通,地级市,江苏省,320000,no,32.03028,120.87472,1799722,PPLA2,2273326,exact,
+320700,连云港市,连云港,地级市,江苏省,320000,no,34.59845,119.21556,10859300,PPLA2,2001009,exact,
+320800,淮安市,淮安,地级市,江苏省,320000,no,33.58861,119.01917,1797873,PPL,4556230,exact,feature PPL chosen by population (no PPLC/PPLA/PPLA2 candidate)
+320900,盐城市,盐城,地级市,江苏省,320000,no,33.3575,120.1573,1787746,PPLA2,1615717,exact,
+321000,扬州市,扬州,地级市,江苏省,320000,no,32.39722,119.43583,1787227,PPL,4559797,exact,feature PPL chosen by population (no PPLC/PPLA/PPLA2 candidate)
+321100,镇江市,镇江,地级市,江苏省,320000,no,32.21086,119.45508,1784642,PPLA2,950516,exact,
+321200,泰州市,泰州,地级市,江苏省,320000,no,32.49069,119.90812,1793505,PPLA3,1607108,exact,feature PPLA3 chosen by population (no PPLC/PPLA/PPLA2 candidate)
+321300,宿迁市,宿迁,地级市,江苏省,320000,no,33.94917,118.29583,1793771,PPLA2,1437685,exact,
+330100,杭州市,杭州,地级市,浙江省,330000,yes,30.29365,120.16142,1808926,PPLA,11936010,exact,
+330200,宁波市,宁波,地级市,浙江省,330000,no,29.87819,121.54945,1799397,PPLA2,3731203,exact,
+330300,温州市,温州,地级市,浙江省,330000,no,27.99942,120.66682,1791388,PPLA3,2650000,exact,feature PPLA3 chosen by population (no PPLC/PPLA/PPLA2 candidate)
+330400,嘉兴市,嘉兴,地级市,浙江省,330000,no,30.7522,120.75,1805953,PPLA2,1180000,exact,
+330500,湖州市,湖州,地级市,浙江省,330000,no,30.8703,120.0933,1806535,PPLA2,1015937,exact,
+330600,绍兴市,绍兴,地级市,浙江省,330000,no,30.00237,120.57864,1795855,PPLA3,2300000,exact,feature PPLA3 chosen by population (no PPLC/PPLA/PPLA2 candidate)
+330700,金华市,金华,地级市,浙江省,330000,no,29.10678,119.64421,1805528,PPLA2,1463990,exact,
+330800,衢州市,衢州,地级市,浙江省,330000,no,28.95944,118.86861,1797264,PPL,902767,exact,feature PPL chosen by population (no PPLC/PPLA/PPLA2 candidate)
+330900,舟山市,舟山,地级市,浙江省,330000,no,29.98869,122.20488,1886762,PPLA3,882932,exact,feature PPLA3 chosen by population (no PPLC/PPLA/PPLA2 candidate)
+331000,台州市,台州,地级市,浙江省,330000,no,28.66266,121.43312,8400694,PPLA2,1485502,exact,
+331100,丽水市,丽水,地级市,浙江省,330000,no,28.46042,119.91029,1803245,PPLA2,451418,exact,
+340100,合肥市,合肥,地级市,安徽省,340000,yes,31.86389,117.28083,1808722,PPLA,9465881,exact,
+340200,芜湖市,芜湖,地级市,安徽省,340000,no,31.35259,118.42947,1791236,PPLA2,1598165,exact,
+340300,蚌埠市,蚌埠,地级市,安徽省,340000,no,32.94083,117.36083,1816440,PPL,972784,exact,feature PPL chosen by population (no PPLC/PPLA/PPLA2 candidate)
+340400,淮南市,淮南,地级市,安徽省,340000,no,32.62639,116.99694,1807681,PPL,3033528,exact,feature PPL chosen by population (no PPLC/PPLA/PPLA2 candidate)
+340500,马鞍山市,马鞍山,地级市,安徽省,340000,no,31.68579,118.51008,1801620,PPLA2,741531,exact,
+340600,淮北市,淮北,地级市,安徽省,340000,no,33.97444,116.79167,1807700,PPLA2,1113321,exact,
+340700,铜陵市,铜陵,地级市,安徽省,340000,no,30.95,117.78333,1792621,PPLA3,402062,exact,feature PPLA3 chosen by population (no PPLC/PPLA/PPLA2 candidate)
+340800,安庆市,安庆,地级市,安徽省,340000,no,30.51365,117.04723,1817993,PPLA2,804493,exact,
+341000,黄山市,黄山,地级市,安徽省,340000,no,29.71139,118.3125,1792359,PPLA3,460786,exact,feature PPLA3 chosen by population (no PPLC/PPLA/PPLA2 candidate)
+341100,滁州市,滁州,地级市,安徽省,340000,no,32.32194,118.29778,1814757,PPLA2,782671,exact,
+341200,阜阳市,阜阳,地级市,安徽省,340000,no,32.9,115.81667,1810845,PPLA2,1768947,exact,
+341300,宿州市,宿州,地级市,安徽省,340000,no,33.63611,116.97889,1793743,PPLA2,1647642,exact,
+341500,六安市,六安,地级市,安徽省,340000,no,31.73561,116.51688,1802206,PPLA2,1644344,exact,
+341600,亳州市,亳州,地级市,安徽省,340000,no,33.87722,115.77028,1816234,PPLA2,1409436,exact,
+341700,池州市,池州,地级市,安徽省,340000,no,30.66134,117.47783,1814934,PPLA2,615274,exact,
+341800,宣城市,宣城,地级市,安徽省,340000,no,30.9525,118.75528,1788081,PPLA2,774332,exact,
+350100,福州市,福州,地级市,福建省,350000,yes,26.06139,119.30611,1810821,PPLA,4094491,exact,"alternatives: 8309983 Fuzhou PPLA2 (26.077,119.292) pop 0"
+350200,厦门市,厦门,地级市,福建省,350000,no,24.47979,118.08187,1790645,PPLA2,4617251,exact,
+350300,莆田市,莆田,地级市,福建省,350000,no,25.43944,119.01028,1798449,PPLA2,1539389,exact,
+350400,三明市,三明,地级市,福建省,350000,no,26.24861,117.61861,1796663,PPLA2,602166,exact,
+350500,泉州市,泉州,地级市,福建省,350000,no,24.91389,118.58583,1797353,PPLA2,1469157,exact,
+350600,漳州市,漳州,地级市,福建省,350000,no,24.51333,117.65556,1785018,PPLA2,589831,exact,
+350700,南平市,南平,地级市,福建省,350000,no,26.645,118.17361,1799846,PPLA2,467875,exact,
+350800,龙岩市,龙岩,地级市,福建省,350000,no,25.07485,117.01775,1802276,PPLA2,1025087,exact,
+350900,宁德市,宁德,地级市,福建省,350000,no,26.66167,119.52278,1806097,PPLA2,429260,exact,
+360100,南昌市,南昌,地级市,江西省,360000,yes,28.68396,115.85306,1800163,PPLA,2357839,exact,
+360200,景德镇市,景德镇,地级市,江西省,360000,no,29.2947,117.20789,1805680,PPLA2,473561,exact,
+360300,萍乡市,萍乡,地级市,江西省,360000,no,27.61672,113.85353,1798654,PPLA2,893550,exact,
+360400,九江市,九江,地级市,江西省,360000,no,29.70475,116.00206,1805179,PPLA2,1164268,exact,
+360500,新余市,新余,地级市,江西省,360000,no,27.80429,114.93335,1788508,PPLA2,839488,exact,
+360600,鹰潭市,鹰潭,地级市,江西省,360000,no,28.23333,117.0,1786577,PPLA2,214229,exact,
+360700,赣州市,赣州,地级市,江西省,360000,no,25.84664,114.9326,1810638,PPLA2,1977253,exact,
+360800,吉安市,吉安,地级市,江西省,360000,no,27.11716,114.97927,1806445,PPLA2,538699,exact,
+360900,宜春市,宜春,地级市,江西省,360000,no,27.83333,114.4,1786746,PPLA2,1045952,exact,
+361000,抚州市,抚州,地级市,江西省,360000,no,27.95999,116.33333,1810820,PPLA2,1089888,exact,
+361100,上饶市,上饶,地级市,江西省,360000,no,28.45179,117.94287,1787858,PPLA2,1116486,exact,
+370100,济南市,济南,地级市,山东省,370000,yes,36.66833,116.99722,1805753,PPLA,8352574,exact,
+370200,青岛市,青岛,地级市,山东省,370000,no,36.06488,120.38042,1797929,PPLA2,7172451,exact,
+370300,淄博市,淄博,地级市,山东省,370000,no,36.79056,118.06333,1785286,PPL,4704138,exact,feature PPL chosen by population (no PPLC/PPLA/PPLA2 candidate)
+370400,枣庄市,枣庄,地级市,山东省,370000,no,34.86472,117.55417,1785453,PPL,3855601,exact,feature PPL chosen by population (no PPLC/PPLA/PPLA2 candidate)
+370500,东营市,东营,地级市,山东省,370000,no,37.46271,118.49165,1812101,PPLA2,998968,exact,
+370600,烟台市,烟台,地级市,山东省,370000,no,37.47649,121.44081,1787093,PPL,7102100,exact,feature PPL chosen by population (no PPLC/PPLA/PPLA2 candidate)
+370700,潍坊市,潍坊,地级市,山东省,370000,no,36.71,119.10194,1791681,PPL,9386705,exact,feature PPL chosen by population (no PPLC/PPLA/PPLA2 candidate)
+370800,济宁市,济宁,地级市,山东省,370000,no,35.405,116.58139,1805518,PPL,1241012,exact,feature PPL chosen by population (no PPLC/PPLA/PPLA2 candidate)
+370900,泰安市,泰安,地级市,山东省,370000,no,36.18528,117.12,1793724,PPLA2,1735425,exact,
+371000,威海市,威海,地级市,山东省,370000,no,37.50914,122.11356,1791673,PPLA2,844310,exact,
+371100,日照市,日照,地级市,山东省,370000,no,35.41414,119.52908,9072919,PPLA2,661943,exact,
+371300,临沂市,临沂,地级市,山东省,370000,no,35.06306,118.34278,1803318,PPLA2,2743843,exact,
+371400,德州市,德州,地级市,山东省,370000,no,37.44661,116.36706,1812955,PPLA2,679535,exact,
+371500,聊城市,聊城,地级市,山东省,370000,no,36.45064,116.00247,1803834,PPLA2,1229768,exact,
+371600,滨州市,滨州,地级市,山东省,370000,no,37.36667,118.01667,1816336,PPLA2,682717,exact,
+371700,菏泽市,菏泽,地级市,山东省,370000,no,35.23929,115.47358,1808198,PPLA2,1346717,exact,
+410100,郑州市,郑州,地级市,河南省,410000,yes,34.75778,113.64861,1784658,PPLA,6650532,exact,
+410200,开封市,开封,地级市,河南省,410000,no,34.7986,114.30742,1804879,PPL,1451741,exact,feature PPL chosen by population (no PPLC/PPLA/PPLA2 candidate)
+410300,洛阳市,洛阳,地级市,河南省,410000,no,34.67345,112.43684,1801792,PPLA2,1390581,exact,
+410400,平顶山市,平顶山,地级市,河南省,410000,no,33.73091,113.31554,1798827,PPLA2,979130,exact,
+410500,安阳市,安阳,地级市,河南省,410000,no,36.096,114.38278,1785294,PPLA2,1146839,exact,
+410600,鹤壁市,鹤壁,地级市,河南省,410000,no,35.73231,114.28616,1808770,PPLA2,634721,exact,
+410700,新乡市,新乡,地级市,河南省,410000,no,35.19033,113.80151,1788572,PPLA2,1047088,exact,
+410800,焦作市,焦作,地级市,河南省,410000,no,35.23925,113.23914,1805987,PPLA2,865413,exact,
+410900,濮阳市,濮阳,地级市,河南省,410000,no,35.75641,115.04363,9181182,PPLA2,655674,exact,"alternatives: 1798422 Puyang Chengguanzhen PPLA3 (35.706,115.028) pop 104994"
+411000,许昌市,许昌,地级市,河南省,410000,no,34.03189,113.86299,1788046,PPLA2,1265536,exact,
+411100,漯河市,漯河,地级市,河南省,410000,no,33.57424,114.03261,1801934,PPLA2,1294974,exact,
+411200,三门峡市,三门峡,地级市,河南省,410000,no,34.78081,111.19287,1796669,PPLA2,669307,exact,
+411300,南阳市,南阳,地级市,河南省,410000,no,33.00524,112.54659,1799629,PPLA2,1811812,exact,
+411400,商丘市,商丘,地级市,河南省,410000,no,34.4143,115.65613,1796134,PPLA2,1859723,exact,
+411500,信阳市,信阳,地级市,河南省,410000,no,32.12278,114.06556,1788534,PPL,1416800,exact,feature PPL chosen by population (no PPLC/PPLA/PPLA2 candidate)
+411600,周口市,周口,地级市,河南省,410000,no,33.61473,114.64986,1784130,PPLA2,505171,exact,
+411700,驻马店市,驻马店,地级市,河南省,410000,no,32.98385,114.02586,1783873,PPLA2,721670,exact,
+420100,武汉市,武汉,地级市,湖北省,420000,yes,30.58333,114.26667,1791247,PPLA,13739000,exact,
+420200,黄石市,黄石,地级市,湖北省,420000,no,30.24706,115.04814,1807234,PPLA2,688090,exact,
+420300,十堰市,十堰,地级市,湖北省,420000,no,32.6475,110.77806,1794903,PPLA2,3460000,exact,
+420500,宜昌市,宜昌,地级市,湖北省,420000,no,30.71444,111.28472,1786764,PPLA2,1350150,exact,
+420600,襄阳市,襄阳,地级市,湖北省,420000,no,32.0422,112.14479,1790587,PPLA2,1294733,exact,
+420700,鄂州市,鄂州,地级市,湖北省,420000,no,30.39607,114.88655,6642286,PPLA2,668727,exact,
+420800,荆门市,荆门,地级市,湖北省,420000,no,31.03361,112.20472,1805611,PPLA2,632954,exact,
+420900,孝感市,孝感,地级市,湖北省,420000,no,30.92689,113.92221,1790254,PPLA2,908266,exact,
+421000,荆州市,荆州,地级市,湖北省,420000,no,30.35028,112.19028,1805540,PPLA2,1052282,exact,
+421100,黄冈市,黄冈,地级市,湖北省,420000,no,30.45143,114.87035,8537264,PPLA2,366769,exact,
+421200,咸宁市,咸宁,地级市,湖北省,420000,no,29.84347,114.32201,1790396,PPLA2,512517,exact,
+421300,随州市,随州,地级市,湖北省,420000,no,31.71111,113.36306,1793879,PPLA2,618582,exact,
+422800,恩施土家族苗族自治州,恩施,自治州,湖北省,420000,no,30.3,109.48333,1811720,PPLA2,279185,stripped-name,SANITY: NEAREST same-province matched city is 179 km away (>150)
+430100,长沙市,长沙,地级市,湖南省,430000,yes,28.19874,112.97087,1815577,PPLA,3093980,exact,
+430200,株洲市,株洲,地级市,湖南省,430000,no,27.83333,113.15,1783763,PPLA2,1129687,exact,
+430300,湘潭市,湘潭,地级市,湖南省,430000,no,27.85,112.9,1790492,PPLA2,959303,exact,
+430400,衡阳市,衡阳,地级市,湖南省,430000,no,26.88946,112.61888,1808370,PPL,1075516,exact,feature PPL chosen by population (no PPLC/PPLA/PPLA2 candidate)
+430500,邵阳市,邵阳,地级市,湖南省,430000,no,27.23818,111.46214,1816920,PPLA2,753194,exact,
+430600,岳阳市,岳阳,地级市,湖南省,430000,no,29.36778,113.12019,13457912,PPLA2,,exact,"population left empty: GeoNames lists 0 here; a record 3 km away (1927639) has 991465, not copied | alternatives: 1927639 Yueyang PPL (29.375,113.095) pop 991465"
+430700,常德市,常德,地级市,湖南省,430000,no,29.03205,111.69844,1791121,PPLA3,1457419,exact,feature PPLA3 chosen by population (no PPLC/PPLA/PPLA2 candidate)
+430800,张家界市,张家界,地级市,湖南省,430000,no,29.12944,110.47833,1813171,PPLA2,441804,exact,
+430900,益阳市,益阳,地级市,湖南省,430000,no,28.56938,112.34733,1808316,PPLA2,1249807,exact,
+431000,郴州市,郴州,地级市,湖南省,430000,no,25.8,113.03333,1815059,PPLA2,822534,stripped-name,
+431100,永州市,永州,地级市,湖南省,430000,no,26.42389,111.61306,1786217,PPLA2,1020715,exact,
+431200,怀化市,怀化,地级市,湖南省,430000,no,27.56337,110.00404,1807689,PPLA2,552622,exact,
+431300,娄底市,娄底,地级市,湖南省,430000,no,27.73444,111.99444,1802238,PPLA2,497171,exact,
+433100,湘西土家族苗族自治州,湘西,自治州,湖南省,430000,no,28.31925,109.73346,1805270,PPLA2,102332,manual-rule,seat searched by hanzi name 吉首
+440100,广州市,广州,地级市,广东省,440000,yes,23.11667,113.25,1809858,PPLA,18676605,exact,
+440200,韶关市,韶关,地级市,广东省,440000,no,24.8,113.58333,1795874,PPLA2,1028460,exact,
+440300,深圳市,深圳,地级市,广东省,440000,no,22.54554,114.0683,1795565,PPLA2,17494398,exact,
+440400,珠海市,珠海,地级市,广东省,440000,no,22.27694,113.56778,1790437,PPLA2,2207090,exact,
+440500,汕头市,汕头,地级市,广东省,440000,no,23.35489,116.67876,1795940,PPLA2,3838900,exact,
+440600,佛山市,佛山,地级市,广东省,440000,no,23.02677,113.13148,1811103,PPLA2,9042509,exact,
+440700,江门市,江门,地级市,广东省,440000,no,22.58333,113.08333,1806299,PPLA2,1795459,exact,
+440800,湛江市,湛江,地级市,广东省,440000,no,21.23391,110.38749,1784990,PPLA2,1400709,exact,
+440900,茂名市,茂名,地级市,广东省,440000,no,21.66625,110.91364,1801180,PPLA2,1307802,exact,
+441200,肇庆市,肇庆,地级市,广东省,440000,no,23.04893,112.46091,1784853,PPLA2,1553109,exact,
+441300,惠州市,惠州,地级市,广东省,440000,no,23.11147,114.41523,1806776,PPLA2,2900113,exact,
+441400,梅州市,梅州,地级市,广东省,440000,no,24.28859,116.11768,1800779,PPLA2,992351,exact,
+441500,汕尾市,汕尾,地级市,广东省,440000,no,22.78199,115.3475,1795928,PPLA2,491766,exact,
+441600,河源市,河源,地级市,广东省,440000,no,23.73333,114.68333,1786112,PPLA2,463907,exact,
+441700,阳江市,阳江,地级市,广东省,440000,no,21.85563,111.96272,1806408,PPLA2,1292987,exact,
+441800,清远市,清远,地级市,广东省,440000,no,23.7,113.03333,1797945,PPLA2,1738424,exact,
+441900,东莞市,东莞,地级市,广东省,440000,no,23.01797,113.74866,1812545,PPLA2,9644871,exact,
+442000,中山市,中山,地级市,广东省,440000,no,22.52306,113.37912,6986104,PPLA2,3841873,exact,
+445100,潮州市,潮州,地级市,广东省,440000,no,23.65396,116.62262,1815395,PPLA2,1750945,exact,
+445200,揭阳市,揭阳,地级市,广东省,440000,no,23.5418,116.36581,1797121,PPLA2,1899394,exact,
+445300,云浮市,云浮,地级市,广东省,440000,no,22.92787,112.03809,1785725,PPLA2,2612800,exact,
+450100,南宁市,南宁,地级市,广西壮族自治区,450000,yes,22.81667,108.31667,1799869,PPLA,5977185,exact,
+450200,柳州市,柳州,地级市,广西壮族自治区,450000,no,24.32405,109.40698,1803300,PPLA2,1436599,exact,
+450300,桂林市,桂林,地级市,广西壮族自治区,450000,no,25.28022,110.29639,1809498,PPLA2,1572300,exact,
+450400,梧州市,梧州,地级市,广西壮族自治区,450000,no,23.48054,111.28848,1790840,PPLA2,761948,exact,
+450500,北海市,北海,地级市,广西壮族自治区,450000,no,21.48349,109.11549,1816705,PPLA2,525329,exact,
+450600,防城港市,防城港,地级市,广西壮族自治区,450000,no,21.76945,108.35661,12269572,PPLA2,276315,exact,
+450700,钦州市,钦州,地级市,广西壮族自治区,450000,no,21.98247,108.65061,1797551,PPLA2,1296300,exact,
+450800,贵港市,贵港,地级市,广西壮族自治区,450000,no,23.11603,109.59472,1809532,PPLA2,1086327,exact,
+450900,玉林市,玉林,地级市,广西壮族自治区,450000,no,22.65541,110.17819,12256566,PPLA2,,stripped-name,"population left empty: GeoNames lists 0 here; a record 4 km away (1785781) has 1056743, not copied | alternatives: 1785781 Yulin PPLA3 (22.631,110.147) pop 1056743"
+451000,百色市,百色,地级市,广西壮族自治区,450000,no,23.89013,106.62684,1816269,PPLA2,686078,exact,SANITY: NEAREST same-province matched city is 173 km away (>150)
+451100,贺州市,贺州,地级市,广西壮族自治区,450000,no,24.40357,111.56675,7576887,PPLA2,1005490,exact,
+451200,河池市,河池,地级市,广西壮族自治区,450000,no,24.69285,108.08376,12358476,PPLA2,330131,exact,
+451300,来宾市,来宾,地级市,广西壮族自治区,450000,no,23.74743,109.22222,1804609,PPLA2,910282,exact,
+451400,崇左市,崇左,地级市,广西壮族自治区,450000,no,22.38161,107.3683,12159964,PPLA2,384905,stripped-name,
+460100,海口市,海口,地级市,海南省,460000,yes,20.03421,110.34651,1809078,PPLA,3001600,exact,
+460200,三亚市,三亚,地级市,海南省,460000,no,18.25435,109.50947,1796556,PPLA2,1031396,exact,
+460300,三沙市,三沙,地级市,海南省,460000,no,16.83912,112.34064,12382279,PPLA2,1443,exact,SANITY: OUTSIDE mainland bbox; NEAREST same-province matched city is 339 km away (>150)
+460400,儋州市,儋州,地级市,海南省,460000,no,19.52134,109.57895,1800234,PPLA3,256652,exact,feature PPLA3 chosen by population (no PPLC/PPLA/PPLA2 candidate)
+500000,重庆市,重庆,直辖市,重庆市,500000,yes,29.56026,106.55771,1814906,PPLA,22000000,exact,
+510100,成都市,成都,地级市,四川省,510000,yes,30.66667,104.06667,1815286,PPLA,20937757,exact,
+510300,自贡市,自贡,地级市,四川省,510000,no,29.34162,104.77689,1783745,PPL,1262064,exact,feature PPL chosen by population (no PPLC/PPLA/PPLA2 candidate)
+510400,攀枝花市,攀枝花,地级市,四川省,510000,no,26.58509,101.71276,6929460,PPLA2,787177,exact,SANITY: NEAREST same-province matched city is 156 km away (>150)
+510500,泸州市,泸州,地级市,四川省,510000,no,28.8903,105.42575,1801640,PPLA2,998900,exact,
+510600,德阳市,德阳,地级市,四川省,510000,no,31.13019,104.38198,1812961,PPLA2,735070,exact,
+510700,绵阳市,绵阳,地级市,四川省,510000,no,31.46784,104.68168,1800627,PPLA3,1550000,exact,feature PPLA3 chosen by population (no PPLC/PPLA/PPLA2 candidate)
+510800,广元市,广元,地级市,四川省,510000,no,32.44201,105.823,1806466,PPLA2,516424,exact,
+510900,遂宁市,遂宁,地级市,四川省,510000,no,30.50802,105.57332,1793900,PPLA3,656760,exact,feature PPLA3 chosen by population (no PPLC/PPLA/PPLA2 candidate)
+511000,内江市,内江,地级市,四川省,510000,no,29.58354,105.06216,1799491,PPLA3,1251095,exact,feature PPLA3 chosen by population (no PPLC/PPLA/PPLA2 candidate)
+511100,乐山市,乐山,地级市,四川省,510000,no,29.56227,103.76386,1804153,PPL,662814,exact,feature PPL chosen by population (no PPLC/PPLA/PPLA2 candidate)
+511300,南充市,南充,地级市,四川省,510000,no,30.79508,106.08473,1800146,PPLA2,1858875,exact,
+511400,眉山市,眉山,地级市,四川省,510000,no,30.04392,103.83696,1800818,PPLA2,1107742,exact,
+511500,宜宾市,宜宾,地级市,四川省,510000,no,28.7593,104.63994,1786770,PPLA3,836340,exact,feature PPLA3 chosen by population (no PPLC/PPLA/PPLA2 candidate)
+511600,广安市,广安,地级市,四川省,510000,no,30.47413,106.63696,1799194,PPLA2,858159,exact,
+511700,达州市,达州,地级市,四川省,510000,no,31.2106,107.46308,1813325,PPLA2,1589435,exact,
+511800,雅安市,雅安,地级市,四川省,510000,no,29.98521,102.999,1787816,PPLA2,612056,exact,
+511900,巴中市,巴中,地级市,四川省,510000,no,31.8694,106.74432,11995100,PPLA2,2712894,exact,
+512000,资阳市,资阳,地级市,四川省,510000,no,30.12108,104.64811,1783683,PPLA2,905729,exact,
+513200,阿坝藏族羌族自治州,阿坝,自治州,四川省,510000,no,31.90059,102.22092,1816868,PPLA2,58390,manual-rule,SANITY: NEAREST same-province matched city is 213 km away (>150) | seat searched by hanzi name 马尔康市
+513300,甘孜藏族自治州,甘孜,自治州,四川省,510000,no,30.00222,101.9569,1802171,PPLA2,100000,manual-rule,seat searched by hanzi name 康定市
+513400,凉山彝族自治州,凉山,自治州,四川省,510000,no,27.89642,102.26341,1789647,PPLA2,481796,manual-rule,SANITY: NEAREST same-province matched city is 156 km away (>150) | seat searched by hanzi name 西昌
+520100,贵阳市,贵阳,地级市,贵州省,520000,yes,26.58333,106.71667,1809461,PPLA,4506134,exact,
+520200,六盘水市,六盘水,地级市,贵州省,520000,no,26.59444,104.83333,8533133,PPL,1320825,exact,feature PPL chosen by population (no PPLC/PPLA/PPLA2 candidate)
+520300,遵义市,遵义,地级市,贵州省,520000,no,27.68667,106.90722,1783621,PPLA2,2037775,exact,
+520400,安顺市,安顺,地级市,贵州省,520000,no,26.25,105.93333,1817968,PPLA2,765313,exact,
+520500,毕节市,毕节,地级市,贵州省,520000,no,27.30193,105.28627,1816373,PPLA2,1137383,exact,
+520600,铜仁市,铜仁,地级市,贵州省,520000,no,27.71722,109.18528,1792592,PPLA2,90593,exact,SANITY: NEAREST same-province matched city is 173 km away (>150)
+522300,黔西南布依族苗族自治州,黔西南,自治州,贵州省,520000,no,25.09617,104.90639,1807566,PPLA3,322890,manual-rule,SANITY: NEAREST same-province matched city is 164 km away (>150) | feature PPLA3 chosen by population (no PPLC/PPLA/PPLA2 candidate) | seat searched by hanzi name 兴义
+522600,黔东南苗族侗族自治州,黔东南,自治州,贵州省,520000,no,26.58583,107.97972,1804866,PPLA2,275745,manual-rule,seat searched by hanzi name 凯里
+522700,黔南布依族苗族自治州,黔南,自治州,贵州省,520000,no,26.26667,107.51667,1811764,PPL,198516,manual-rule,feature PPL chosen by population (no PPLC/PPLA/PPLA2 candidate) | seat searched by hanzi name 都匀
+530100,昆明市,昆明,地级市,云南省,530000,yes,25.03889,102.71833,1804651,PPLA,5950578,exact,
+530300,曲靖市,曲靖,地级市,云南省,530000,no,25.48333,103.78333,1797318,PPL,1408500,exact,feature PPL chosen by population (no PPLC/PPLA/PPLA2 candidate)
+530400,玉溪市,玉溪,地级市,云南省,530000,no,24.355,102.54222,1784185,PPLA3,103829,exact,feature PPLA3 chosen by population (no PPLC/PPLA/PPLA2 candidate)
+530500,保山市,保山,地级市,云南省,530000,no,25.11626,99.16366,1281673,PPLA2,935618,exact,
+530600,昭通市,昭通,地级市,云南省,530000,no,27.31667,103.71667,1784841,PPL,787845,exact,SANITY: NEAREST same-province matched city is 204 km away (>150) | feature PPL chosen by population (no PPLC/PPLA/PPLA2 candidate)
+530700,丽江市,丽江,地级市,云南省,530000,no,26.86879,100.22072,1813253,PPLA2,211151,exact,
+530800,普洱市,普洱,地级市,云南省,530000,no,22.78863,100.97481,1794209,PPLA3,296565,exact,feature PPLA3 chosen by population (no PPLC/PPLA/PPLA2 candidate)
+530900,临沧市,临沧,地级市,云南省,530000,no,23.87972,100.09455,1803590,PPLA2,323708,exact,SANITY: NEAREST same-province matched city is 151 km away (>150)
+532300,楚雄彝族自治州,楚雄,自治州,云南省,530000,no,25.03639,101.54556,1814760,PPLA2,555081,stripped-name,
+532500,红河哈尼族彝族自治州,红河,自治州,云南省,530000,no,23.36779,103.38212,13512502,PPLA2,595100,manual-rule,seat searched by hanzi name 蒙自市
+532600,文山壮族苗族自治州,文山,自治州,云南省,530000,no,23.36306,104.25047,8505006,PPLA2,450000,stripped-name,
+532800,西双版纳傣族自治州,西双版纳,自治州,云南省,530000,no,22.01479,100.79843,1785710,PPLA3,205523,manual-rule,feature PPLA3 chosen by population (no PPLC/PPLA/PPLA2 candidate) | seat searched by hanzi name 景洪
+532900,大理白族自治州,大理,自治州,云南省,530000,no,25.58474,100.21229,1814093,PPLA2,235305,stripped-name,
+533100,德宏傣族景颇族自治州,德宏,自治州,云南省,530000,no,24.43532,98.58375,12358512,PPLA3,99970,manual-rule,"DOUBT: not seat-level and population under 100k | feature PPLA3 chosen by population (no PPLC/PPLA/PPLA2 candidate) | seat searched by hanzi name 芒市 | alternatives: 1280623 Mangshi PPLA4 (24.453,98.570) pop 46353"
+533300,怒江傈僳族自治州,怒江,自治州,云南省,530000,no,25.8232,98.85853,13512503,PPLA2,197000,manual-rule,seat searched by hanzi name 泸水市
+533400,迪庆藏族自治州,迪庆,自治州,云南省,530000,no,27.82511,99.70779,7910932,PPLA2,186400,manual-rule,seat searched by hanzi name 香格里拉
+540100,拉萨市,拉萨,地级市,西藏自治区,540000,yes,29.65,91.1,1280737,PPLA,867900,exact,
+540200,日喀则市,日喀则,地级市,西藏自治区,540000,no,29.25,88.88333,1279715,PPLA2,80000,exact,SANITY: NEAREST same-province matched city is 219 km away (>150)
+540300,昌都市,昌都,地级市,西藏自治区,540000,no,31.1304,97.17982,1280281,PPLA2,86280,exact,SANITY: NEAREST same-province matched city is 317 km away (>150)
+540400,林芝市,林芝,地级市,西藏自治区,540000,no,29.64885,94.35509,13512708,PPLA2,200000,stripped-name,"SANITY: NEAREST same-province matched city is 254 km away (>150) | alternatives: 1281650 Bayi PPLA4 (29.658,94.359) pop 21400"
+540500,山南市,山南,地级市,西藏自治区,540000,no,29.24301,91.77239,8067345,PPLA2,353700,exact,
+540600,那曲市,那曲,地级市,西藏自治区,540000,no,31.47678,92.05729,1280517,PPLA2,30000,exact,SANITY: NEAREST same-province matched city is 223 km away (>150)
+542500,阿里地区,阿里,地区,西藏自治区,540000,no,32.50124,80.09758,1280003,PPLA2,24910,manual-rule,SANITY: NEAREST same-province matched city is 913 km away (>150) | seat searched by hanzi name 噶尔县
+610100,西安市,西安,地级市,陕西省,610000,yes,34.25833,108.92861,1790630,PPLA,12952907,exact,
+610200,铜川市,铜川,地级市,陕西省,610000,no,34.8988,108.95056,7064006,PPLA2,417740,exact,"DOUBT: 1 seat-level or >=100k alternative(s) >20 km away | alternatives: 1795196 Tongchuanshi PPL (35.075,109.085) pop 223603"
+610300,宝鸡市,宝鸡,地级市,陕西省,610000,no,34.36775,107.23705,10942359,PPLA2,1437802,exact,
+610400,咸阳市,咸阳,地级市,陕西省,610000,no,34.33778,108.70261,1790353,PPLA3,1034081,exact,feature PPLA3 chosen by population (no PPLC/PPLA/PPLA2 candidate)
+610500,渭南市,渭南,地级市,陕西省,610000,no,34.50355,109.50891,1791636,PPLA2,1199290,exact,
+610600,延安市,延安,地级市,陕西省,610000,no,36.59889,109.49167,1787765,PPLA2,475234,exact,SANITY: NEAREST same-province matched city is 189 km away (>150)
+610700,汉中市,汉中,地级市,陕西省,610000,no,33.07507,107.02214,1808857,PPLA2,1006557,exact,
+610800,榆林市,榆林,地级市,陕西省,610000,no,38.29181,109.73753,1785777,PPLA2,90870,exact,SANITY: NEAREST same-province matched city is 189 km away (>150)
+610900,安康市,安康,地级市,陕西省,610000,no,32.68,109.01722,1789065,PPLA2,870126,exact,SANITY: NEAREST same-province matched city is 157 km away (>150)
+611000,商洛市,商洛,地级市,陕西省,610000,no,33.86667,109.93056,1796068,PPLA2,531696,exact,
+620100,兰州市,兰州,地级市,甘肃省,620000,yes,36.05701,103.83987,1804430,PPLA,4359446,exact,
+620200,嘉峪关市,嘉峪关,地级市,甘肃省,620000,no,39.81121,98.28618,1280957,PPLA2,231853,exact,
+620300,金昌市,金昌,地级市,甘肃省,620000,no,38.50062,102.19379,1805733,PPLA2,228561,exact,
+620400,白银市,白银,地级市,甘肃省,620000,no,36.54696,104.17023,1817240,PPLA2,294400,exact,
+620500,天水市,天水,地级市,甘肃省,620000,no,34.57952,105.74238,1792892,PPLA3,1212791,exact,feature PPLA3 chosen by population (no PPLC/PPLA/PPLA2 candidate)
+620600,武威市,武威,地级市,甘肃省,620000,no,37.92672,102.63202,1803936,PPLA2,1010295,exact,
+620700,张掖市,张掖,地级市,甘肃省,620000,no,38.93417,100.45167,1785036,PPLA2,507433,exact,SANITY: NEAREST same-province matched city is 159 km away (>150)
+620800,平凉市,平凉,地级市,甘肃省,620000,no,35.53917,106.68611,1798760,PPLA2,504848,exact,
+620900,酒泉市,酒泉,地级市,甘肃省,620000,no,39.74318,98.51736,1279945,PPLA2,428346,exact,
+621000,庆阳市,庆阳,地级市,甘肃省,620000,no,35.70976,107.64455,12359313,PPLA2,2125400,exact,
+621100,定西市,定西,地级市,甘肃省,620000,no,35.57088,104.62303,1812749,PPLA2,420614,exact,
+621200,陇南市,陇南,地级市,甘肃省,620000,no,33.39791,104.91703,11778484,PPLA2,85826,exact,SANITY: NEAREST same-province matched city is 152 km away (>150)
+622900,临夏回族自治州,临夏,自治州,甘肃省,620000,no,35.60028,103.20639,1803331,PPLA3,274466,stripped-name,feature PPLA3 chosen by population (no PPLC/PPLA/PPLA2 candidate)
+623000,甘南藏族自治州,甘南,自治州,甘肃省,620000,no,34.98556,102.90944,1808181,PPLA3,59148,manual-rule,DOUBT: not seat-level and population under 100k | feature PPLA3 chosen by population (no PPLC/PPLA/PPLA2 candidate) | seat searched by hanzi name 合作
+630100,西宁市,西宁,地级市,青海省,630000,yes,36.62554,101.75739,1788852,PPLA,2467965,exact,
+630200,海东市,海东,地级市,青海省,630000,no,36.48,102.41639,1799471,PPL,260184,exact,feature PPL chosen by population (no PPLC/PPLA/PPLA2 candidate)
+632200,海北藏族自治州,海北,自治州,青海省,630000,no,36.89083,100.99972,1796743,PPLA3,11196,manual-rule,DOUBT: not seat-level and population under 100k | feature PPLA3 chosen by population (no PPLC/PPLA/PPLA2 candidate) | seat searched by hanzi name 海晏县
+632300,黄南藏族自治州,黄南,自治州,青海省,630000,no,35.51483,102.016,1797091,PPLA2,103700,manual-rule,seat searched by hanzi name 同仁
+632500,海南藏族自治州,海南,自治州,青海省,630000,no,36.28139,100.61306,1798403,PPLA2,46907,manual-rule,seat searched by hanzi name 共和县
+632600,果洛藏族自治州,果洛,自治州,青海省,630000,no,34.47442,100.24496,7931312,PPLA2,59900,manual-rule,SANITY: NEAREST same-province matched city is 199 km away (>150) | seat searched by hanzi name 玛沁县
+632700,玉树藏族自治州,玉树,自治州,青海省,630000,no,33.00118,97.00893,1281105,PPLA2,141308,manual-rule,SANITY: NEAREST same-province matched city is 341 km away (>150) | seat searched by hanzi name 玉树市
+632800,海西蒙古族藏族自治州,海西,自治州,青海省,630000,no,37.376,97.37457,1281378,PPLA3,,manual-rule,"SANITY: NEAREST same-province matched city is 313 km away (>150) | DOUBT: GeoNames population is 0 (unknown), so rank rests on feature code only | feature PPLA3 chosen by population (no PPLC/PPLA/PPLA2 candidate) | seat searched by hanzi name 德令哈"
+640100,银川市,银川,地级市,宁夏回族自治区,640000,yes,38.46806,106.27306,1786657,PPLA,2859074,exact,
+640200,石嘴山市,石嘴山,地级市,宁夏回族自治区,640000,no,38.98082,106.3892,12324556,PPLA2,739400,exact,
+640300,吴忠市,吴忠,地级市,宁夏回族自治区,640000,no,37.9867,106.201,1790842,PPLA2,7202654,exact,
+640400,固原市,固原,地级市,宁夏回族自治区,640000,no,36.00667,106.28083,1809152,PPLA2,411854,exact,SANITY: NEAREST same-province matched city is 193 km away (>150)
+640500,中卫市,中卫,地级市,宁夏回族自治区,640000,no,37.51129,105.19067,1784285,PPLA2,1174600,exact,
+650100,乌鲁木齐市,乌鲁木齐,地级市,新疆维吾尔自治区,650000,yes,43.80096,87.60046,1529102,PPLA,4054000,exact,
+650200,克拉玛依市,克拉玛依,地级市,新疆维吾尔自治区,650000,no,45.58473,84.88724,1529401,PPLA2,261445,exact,SANITY: NEAREST same-province matched city is 197 km away (>150)
+650400,吐鲁番市,吐鲁番,地级市,新疆维吾尔自治区,650000,no,42.94769,89.17886,1529114,PPLA2,273385,exact,SANITY: NEAREST same-province matched city is 159 km away (>150)
+650500,哈密市,哈密,地级市,新疆维吾尔自治区,650000,no,42.83393,93.50601,1529484,PPL,246373,exact,SANITY: NEAREST same-province matched city is 353 km away (>150) | feature PPL chosen by population (no PPLC/PPLA/PPLA2 candidate)
+652300,昌吉回族自治州,昌吉,自治州,新疆维吾尔自治区,650000,no,44.00782,87.30461,1529569,PPLA2,198776,stripped-name,
+652700,博尔塔拉蒙古自治州,博尔塔拉,自治州,新疆维吾尔自治区,650000,no,44.89334,82.06993,8521718,PPL,235585,manual-rule,feature PPL chosen by population (no PPLC/PPLA/PPLA2 candidate) | seat searched by hanzi name 博乐
+652800,巴音郭楞蒙古自治州,巴音郭楞,自治州,新疆维吾尔自治区,650000,no,41.76055,86.15231,1529376,PPLA2,549324,manual-rule,SANITY: NEAREST same-province matched city is 256 km away (>150) | seat searched by hanzi name 库尔勒
+652900,阿克苏地区,阿克苏,地区,新疆维吾尔自治区,650000,no,41.18418,80.27921,1529660,PPLA2,535657,stripped-name,SANITY: NEAREST same-province matched city is 315 km away (>150)
+653000,克孜勒苏柯尔克孜自治州,克孜勒苏柯尔克孜,自治州,新疆维吾尔自治区,650000,no,39.70842,76.17971,1281743,PPLA2,285000,manual-rule,seat searched by hanzi name 阿图什
+653100,喀什地区,喀什,地区,新疆维吾尔自治区,650000,no,39.46718,75.98675,1280849,PPLA2,506640,stripped-name,"alternatives: 1538369 Kax PPLA4 (43.641,81.870) pop 23543"
+653200,和田地区,和田,地区,新疆维吾尔自治区,650000,no,37.10927,79.93433,1281019,PPLA3,408894,stripped-name,SANITY: NEAREST same-province matched city is 433 km away (>150) | feature PPLA3 chosen by population (no PPLC/PPLA/PPLA2 candidate)
+654000,伊犁哈萨克自治州,伊犁,自治州,新疆维吾尔自治区,650000,no,43.91515,81.32151,1529435,PPLA2,269158,manual-rule,seat searched by hanzi name 伊宁
+654200,塔城地区,塔城,地区,新疆维吾尔自治区,650000,no,46.74535,82.95847,1529167,PPLA2,161037,stripped-name,SANITY: NEAREST same-province matched city is 197 km away (>150)
+654300,阿勒泰地区,阿勒泰,地区,新疆维吾尔自治区,650000,no,47.8505,88.13286,1529651,PPLA3,190064,stripped-name,SANITY: NEAREST same-province matched city is 353 km away (>150) | feature PPLA3 chosen by population (no PPLC/PPLA/PPLA2 candidate)
+810000,香港特别行政区,香港,特别行政区,香港特别行政区,810000,no,22.27832,114.17469,1819729,PPLC,7396076,manual-rule,"GeoNames HK file, highest-population PPLC/same-name place: Hong Kong. Code is the province-level SAR code 810000 from the MCA table, not a prefecture-level code; not in the 333."
+820000,澳门特别行政区,澳门,特别行政区,澳门特别行政区,820000,no,22.20056,113.54611,1821274,PPLC,649335,manual-rule,"GeoNames MO file, highest-population PPLC/same-name place: Macau. Code is the province-level SAR code 820000 from the MCA table, not a prefecture-level code; not in the 333."
+,台北市,台北,省会,台湾省,710000,yes,25.05306,121.52639,1668341,PPLC,7871900,manual-rule,"GeoNames TW file, highest-population PPLC/same-name place: Taipei. No code: MCA table has no prefecture-level entries under 台湾省 (710000); treated as the province seat for map use."

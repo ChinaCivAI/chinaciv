@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-CN">
+  <title>中国策略地图 · 更新记录</title>
+  <id>tag:chinaciv.ai,updates</id>
+  <link rel="self" href="https://civchina.vercel.app/updates/feed.xml"/>
+  <link rel="alternate" href="https://civchina.vercel.app/updates/"/>
+  <updated>2026-12-08T00:00:00Z</updated>
+  <entry>
+    <title>2026-12-08 更新</title>
+    <id>tag:chinaciv.ai,2026-12-08:updates</id>
+    <link rel="alternate" href="https://civchina.vercel.app/updates/#d-2026-12-08"/>
+    <updated>2026-12-08T00:00:00Z</updated>
+    <content type="text">汉中首行改为 2025 年统计公报数据。
+海口、儋州、迪庆首行改为 2025 年统计公报数据。
+有经济数据的城市增至 332 个，其中 283 个首行为 2025 年数据。
+北京、上海、天津、重庆改用各市 2025 年统计公报数据，初步数标 ＊。
+本日核对了 4 个城市的数字，逐城列表见更新记录页。</content>
+  </entry>
+  <entry>
+    <title>2026-12-07 更新</title>
+    <id>tag:chinaciv.ai,2026-12-07:updates</id>
+    <link rel="alternate" href="https://civchina.vercel.app/updates/#d-2026-12-07"/>
+    <updated>2026-12-07T00:00:00Z</updated>
+    <content type="text">chinaciv.ai 上线；新增城市图层、世界遗产图层、排行页、来源页和更新记录。
+新增英文说明页，介绍数据怎么来、怎么核对。
+内蒙古、青海、陕西 30 个盟市州改用 2020 年人口普查数（共 321 个城市有普查人口）。
+有经济数据的城市增至 328 个，其中 275 个首行为 2025 年数据；新增长治、铜川、黄南、果洛。
+来源链接改为金色，不再是浏览器默认的蓝色。
+本日核对了 191 个城市的数字，逐城列表见更新记录页。</content>
+  </entry>
+  <entry>
+    <title>2026-12-06 更新</title>
+    <id>tag:chinaciv.ai,2026-12-06:updates</id>
+    <link rel="alternate" href="https://civchina.vercel.app/updates/#d-2026-12-06"/>
+    <updated>2026-12-06T00:00:00Z</updated>
+    <content type="text">修复手机上城市徽章数字溢出六边形的问题。
+v1.23 97 个城市首行改用 2025 年公报数据；71 张历年表加注不可直接比较。
+v1.22 手机上点图例可保持筛选，新增“清除筛选”按钮。
+v1.21 303 个城市有经济数据；广东、宁夏、新疆新增省级 2025 年一行。
+v1.20 济南、临沂、东莞改用 2025 年公报数据；50 个城市页新增历年表口径说明。
+v1.19 湖北 13 个地市和郑州等 5 个城市改用 2025 年公报数据；吉林 9 个市州更新到 2024 年。
+v1.18 18 个省有 2025 年统计公报数据；湖北、辽宁、黑龙江有 2024 年数据。
+本日核对了 84 个城市的数字，逐城列表见更新记录页。</content>
+  </entry>
+  <entry>
+    <title>2026-12-05 更新</title>
+    <id>tag:chinaciv.ai,2026-12-05:updates</id>
+    <link rel="alternate" href="https://civchina.vercel.app/updates/#d-2026-12-05"/>
+    <updated>2026-12-05T00:00:00Z</updated>
+    <content type="text">v1.17 广东 21 个城市页更新到 2024 年，66 个城市首行改为最新年份。
+v1.16 31 个省新增粮食 2018–2025 年和研发经费 2015–2025 年历年数据。
+v1.15 各省粮食和研发经费数据更新到 2025 年。
+v1.14 13 个省的历年数据表新增 2025 年一行，来自各省 2025 年统计公报。
+v1.13 省级数据更新到 2024 年；44 个城市新增 2024 或 2025 年数据。
+v1.12 广东 21 个城市页新增历年数据表。
+v1.11 339 个城市页成为独立页面，另有全部城市索引页。
+v1.10 31 个省的省级页新增历年数据表，取自 2014–2025 年的《中国统计年鉴》。
+v1.9 301 个城市有经济数据；146 个城市新增 2020 年人口结构。
+v1.8 339 个城市各有分享链接和分享卡片。
+v1.7 292 个城市有 2023 年经济数据；246 个城市新增文化名录。
+v1.6 普查人口增至 291 个城市；171 个城市有经济数据；新增北京 16 个区的分区页。
+v1.5 人口排名只在有普查数的 218 个城市间排；手机顶栏新增“更多”菜单。
+v1.4 有 2023 年经济数据的城市增至 144 个，新增 83 个。
+v1.3 61 个城市有 2023 年经济数据，上海增加 1953–2023 年人口历史。
+v1.2 41 个城市有 2023 年经济数据，上海新增 16 个区的分区页。
+v1.1 地图标出钓鱼岛和南海诸岛，新增首次访问提示和分享图。
+v1 中国城市统计地图首次公开上线。
+本日核对了 49 个城市的数字，逐城列表见更新记录页。</content>
+  </entry>
+</feed>

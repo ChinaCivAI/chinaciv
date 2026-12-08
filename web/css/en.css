@@ -1,0 +1,26 @@
+/* English data pages (/en/): a small layer over citypage.css. Latin type, left-aligned wrapping source column, 44px tap targets. */
+html[lang="en"] body.en { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; overflow-wrap: anywhere; }
+html[lang="en"] body.en h1 { font-family: Georgia, "Times New Roman", serif; font-weight: 700; line-height: 1.15; letter-spacing: 0; }
+body.en .cp-wrap { max-width: 860px; margin: 0 auto; padding-left: 16px; padding-right: 16px; }
+body.en .cp-site a, body.en .cp-crumb a, body.en .cp-btn, body.en .en-src a, body.en .rk-card, body.en .en-sibs a, body.en summary {
+  display: inline-flex; align-items: center; min-height: 44px; box-sizing: border-box; }
+body.en .cp-site { display: flex; flex-wrap: wrap; gap: 4px 16px; align-items: center; }
+body.en .cp-crumb { display: flex; flex-wrap: wrap; gap: 0 8px; align-items: center; }
+body.en .cp-links { display: flex; flex-wrap: wrap; gap: 8px; }
+body.en .en-sibs { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 4px 12px; list-style: none; padding: 0; }
+body.en .en-sibs a { flex-wrap: wrap; gap: 0 6px; }
+body.en .en-sibs small { opacity: .6; }
+body.en .en-scroll { overflow-x: auto; max-width: 100%; -webkit-overflow-scrolling: touch; }
+body.en table.en-t th, body.en table.en-t td { text-align: left; white-space: normal; vertical-align: top; padding: 8px 10px; }
+body.en table.en-t td.en-v, body.en table.en-t th.en-v, body.en table.en-t td.rk-n, body.en table.en-t td.rk-v { text-align: right; white-space: nowrap; font-variant-numeric: tabular-nums; }
+body.en table.en-t .en-src { min-width: 14em; }
+body.en .en-pub { display: block; opacity: .65; font-size: .8em; white-space: normal; }
+body.en .rk-city small { display: block; opacity: .6; font-weight: 400; }
+body.en .rk-index { list-style: none; padding: 0; display: grid; gap: 8px; }
+body.en .rk-card { display: flex; flex-direction: column; align-items: flex-start; justify-content: center; padding: 10px 14px; }
+body.en .cp-foot2 { margin-top: 32px; font-size: .85em; opacity: .8; }
+/* Tables keep readable columns on phones and scroll sideways instead of breaking words letter by letter. */
+body.en table.en-t { min-width: 560px; overflow-wrap: normal; word-break: normal; }
+body.en table.en-t th, body.en table.en-t td { overflow-wrap: normal; word-break: normal; }
+body.en table.en-t .cv-qx-first, body.en table.en-t thead th:first-child { min-width: 9em; }
+body.en table.en-t td:nth-child(3), body.en table.en-t th:nth-child(3) { white-space: nowrap; }

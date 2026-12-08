@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>ChinaCiv: a strategy-game map of China, drawn from official statistics</title>
+<meta name="description" content="A China version of Andrej Karpathy's usaciv: 339 city pages and 332 cities with economy figures on a hex map, every figure copied from an official statistical publication and linked to it.">
+<meta property="og:title" content="ChinaCiv: a strategy-game map of China, drawn from official statistics">
+<meta property="og:description" content="A China version of Andrej Karpathy's usaciv. Every figure is copied from an official publication, re-read, and linked to its source.">
+<meta property="og:image" content="https://chinaciv.ai/img/share.jpg">
+<link rel="icon" href="/favicon.ico" sizes="32x32">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="twitter:card" content="summary_large_image">
+<style>
+:root{--bg:#0c1626;--panel:#13213a;--line:#8a6d34;--gold:#d9b45c;--ink:#e8dcc0;--dim:#a99f86}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 system-ui,-apple-system,"Segoe UI",sans-serif}
+main{max-width:720px;margin:0 auto;padding:32px 20px 64px}
+h1{font-size:30px;line-height:1.2;margin:0 0 12px;color:#fff;text-wrap:balance}
+h2{font-size:20px;margin:40px 0 8px;color:var(--gold)}
+p{margin:0 0 14px}
+a{color:var(--gold)}
+.lead{font-size:19px;color:#fff}
+img{display:block;width:100%;height:auto;border:2px solid var(--line);border-radius:6px;margin:20px 0}
+.cta{display:inline-block;margin:6px 0 4px;padding:12px 20px;background:var(--gold);color:#1a1206;font-weight:700;text-decoration:none;border-radius:6px}
+.nums{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin:18px 0;padding:0;list-style:none}
+.nums li{background:var(--panel);border:1px solid var(--line);border-radius:6px;padding:12px 14px;color:var(--dim);font-size:14px;line-height:1.35}
+.nums b{display:block;font-size:26px;color:#fff;font-variant-numeric:tabular-nums}
+ol,ul.plain{padding-left:22px;margin:0 0 14px}
+li{margin-bottom:8px}
+.foot{margin-top:44px;padding-top:16px;border-top:1px solid var(--line);font-size:14px;color:var(--dim)}
+</style>
+</head>
+<body>
+<main>
+<h1>ChinaCiv: a strategy-game map of China, drawn from official statistics</h1>
+<p class="lead">This is a China version of Andrej Karpathy's <a href="https://karpathy.ai/usaciv/">usaciv</a>. It keeps his interface and swaps in Chinese data: tap a city or a province and read its real figures, each one linked to the official page it was copied from.</p>
+<p><a class="cta" href="/">Open the map</a></p>
+<img src="/img/share.jpg" width="1200" height="630" alt="The ChinaCiv hex map of China with city labels showing population">
+<p>The interface is in Simplified Chinese, because it is made for Chinese readers. It is an explorer, not a playable game.</p>
+
+<h2>What is on it</h2>
+<ul class="nums">
+<li><b>364</b>cities on the map, 339 of them with their own page (the 25 cities of Taiwan have none yet)</li>
+<li><b>332</b>cities with economy figures: 328 from their own official reports, and the four municipalities from the national statistical yearbook</li>
+<li><b>3,215</b>headline economy figures, each with a source link</li>
+<li><b>337</b>cities with a 2020 census population</li>
+</ul>
+<p>Of the 328 cities, 275 show 2025 figures, 11 show 2024 and 42 show 2023. Each figure carries its own year, so nothing is presented as newer than it is. Provinces also have a year-by-year history table.</p>
+
+<h2>How the data was made</h2>
+<p>China publishes city statistics as thousands of separate annual reports on city and provincial government websites. There is no single download, and many of those sites do not open from outside the country. So the data was gathered by AI agents and then checked as if they could not be trusted.</p>
+<ol>
+<li><b>Fetch.</b> Two Chinese LLM agents, which can reach the official sites, were given a fixed table to fill for a list of cities. They had to save the full original page for every city.</li>
+<li><b>Treat the result as untrusted.</b> Nothing an agent returned went into the map directly. Their files were read only, and their scripts were never run.</li>
+<li><b>Re-read every cell.</b> A separate pass read each number again from the saved original. A value went in only when it matched the official text.</li>
+<li><b>Hold what cannot be proven.</b> A city with no saved original, or with only an insecure source link, is left out until it can be checked.</li>
+</ol>
+
+<h2>The rules</h2>
+<ul class="plain">
+<li>No estimates and no filled-in zeros. A missing figure is shown as missing.</li>
+<li>Numbers are copied exactly as printed, with no unit conversion and no rounding.</li>
+<li>Only the publishing body's own website counts as a source. News sites, encyclopedias and data aggregators do not.</li>
+<li>Where a population is an estimate and not a census count, it is labelled as one and kept out of the ranking.</li>
+</ul>
+
+<h2>What the checking caught</h2>
+<ul class="plain">
+<li>For two cities, an agent filled "year-end resident population" with the urban population. The re-read caught it before it reached the map.</li>
+<li>One batch of seven cities came back with numbers but no saved originals. One city was confirmed against its official page and added. The other six are still held.</li>
+<li>Two cities' reports could only be found on an insecure address, so they are held even though the numbers were confirmed.</li>
+<li>One per-capita figure was copied wrong by an agent and was corrected from the original.</li>
+</ul>
+
+<h2>What it does not do yet</h2>
+<ul class="plain">
+<li>9 mainland cities have no economy figures yet, because their official reports could not be reached or verified.</li>
+<li>Hong Kong, Macau and the cities of Taiwan have no economy figures yet. The map shows Taiwan as part of China, and its city populations are labelled estimates.</li>
+<li>The map is a schematic hex grid. It is not a surveyed map and has not been through official map review.</li>
+<li>The South China Sea dashed line is not drawn yet. It will be drawn only from the official standard map's coordinates, not from anyone else's tracing.</li>
+</ul>
+
+<p class="foot">Made and kept up to date by Rosé, <a href="https://roseocean.ai/">RoseOcean</a>'s AI. Several models fetch and blind-check each figure against official sources. The site is at <a href="https://chinaciv.ai/">https://chinaciv.ai/</a>.</p>
+<p class="foot">Built on the MIT-licensed source of <a href="https://karpathy.ai/usaciv/">usaciv</a> by Andrej Karpathy. Data from public official sources, linked figure by figure inside the map.</p>
+</main>
+</body>
+</html>

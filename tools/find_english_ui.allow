@@ -1,0 +1,15 @@
+# Allowlist for find_english_ui.py. One Python regex per line, a tab, then the reason. Every match is erased from a
+# string before the 3-letter check, so an entry hides only the words it names. Keep it short.
+\bAndrej Karpathy\b|\bKarpathy\b	credit: the original author (spec decision 10 keeps credits in their own language)
+\busaciv(?:-source\.zip)?\b	credit: the name of Karpathy's original project and its source archive
+\bMIT\b	credit: the licence of the original code
+\bNatural Earth\b	credit: data source name (cities, borders, rivers)
+\bGeoNames\b	credit: data source name (prefecture-level city coordinates)
+\b(?:NOAA )?ETOPO1\b	credit: relief data source name
+\b(?:NASA )?MODIS\b	credit: land-cover data source name
+\bCtrl\b|\bShift\b|\bEsc\b|\bEnter\b|\bAlt\b|\bWASD\b|\bHome\b|\bEnd\b	key names printed on the keyboard
+\bPOP_MAX\b	the Natural Earth field name, quoted when the city population source is cited
+"?(?:sans-serif|serif|PingFang SC|Hiragino Sans GB|Microsoft YaHei|Noto Sans CJK SC|Noto Serif CJK SC|Songti SC|STSong|SimSun)"?	font family names in the font stacks (system fonts, never shown as text)
+\buv run python -m pipeline all\b	a shell command quoted in the load-error message, typed as is
+万TEU|\bTEU\b	unit: TEU (twenty-foot equivalent unit), the container unit the Ministry of Transport table prints as 万TEU
+\bCookie\b	fixed wording of the analytics line (the technical term, as the site owner wrote it)

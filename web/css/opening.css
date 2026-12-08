@@ -1,0 +1,7 @@
+/* The opening screen's pictures, parked with the screen (5 Dec 2026). index.html does not link this file, so
+   the public export leaves the two pictures out. To restore the opening: link this file after style.css and add
+   "./opening/index.js" back to js/ext/index.js. */
+.op-art { background: url("../img/opening-wide.jpg") 22% 50% / cover no-repeat; }
+@media (max-width: 760px), (orientation: portrait) and (max-width: 900px) {
+  .op-art { background-image: url("../img/opening-tall.jpg"); background-position: 50% 0%; }
+}

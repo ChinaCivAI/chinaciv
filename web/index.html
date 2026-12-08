@@ -1,0 +1,184 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>中国策略地图：用真实统计数据画成的六边形地图</title>
+  <meta name="description" content="把中国画成一张策略游戏风格的六边形地图，有地形、河流、省界和城市旗标。点城市，看人口、经济和产出，数据来自国家统计局等公开来源。">
+  <meta name="theme-color" content="#131e2a">
+  <link rel="icon" type="image/svg+xml" href="/icon.svg">
+  <link rel="icon" href="/favicon.ico" sizes="32x32">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <link rel="alternate" type="application/atom+xml" title="更新记录" href="/updates/feed.xml">
+  <link rel="canonical" href="https://civchina.vercel.app/">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://civchina.vercel.app/">
+  <meta property="og:image" content="https://civchina.vercel.app/img/share.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="中国六边形策略地图：全国视图，带城市旗标">
+  <meta property="og:locale" content="zh_CN">
+  <meta property="og:site_name" content="中国策略地图">
+  <meta property="og:title" content="中国策略地图：用真实统计数据画成的六边形地图">
+  <meta property="og:description" content="把中国画成一张策略游戏风格的六边形地图，点城市看真实的人口、经济和产出。">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://civchina.vercel.app/img/share.jpg">
+  <meta name="twitter:image:alt" content="中国六边形策略地图：全国视图，带城市旗标">
+  <meta name="twitter:title" content="中国策略地图：用真实统计数据画成的六边形地图">
+  <meta name="twitter:description" content="把中国画成一张策略游戏风格的六边形地图，点城市看真实的人口、经济和产出。">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header id="topbar">
+    <div class="brand" title="中国"><span class="brand-emblem" aria-hidden="true">★</span><span class="brand-text">中国</span></div>
+    <!-- Phones only: opens the same share popover as 分享 in 更多 (ui/topbar.js). -->
+    <button id="btn-share-top" class="btn btn-share-top" type="button" aria-haspopup="dialog" aria-label="分享当前视图" title="分享：复制链接或下载图片"></button>
+    <div id="yields" class="yields" aria-label="全国产出"></div>
+    <div class="spacer"></div>
+    <div class="search" role="search">
+      <span class="search-ic" aria-hidden="true"></span>
+      <input id="search-input" type="search" placeholder="搜索城市和省份" autocomplete="off" spellcheck="false"
+        role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="search-results" aria-label="搜索城市和省份（按 / 或 Ctrl K）">
+      <kbd class="search-kbd" aria-hidden="true">/</kbd>
+    </div>
+    <div id="turn" class="turn"></div>
+    <!-- Narrow screens and touch: Share, Help and the Handbook sit behind this button (ui/topbar.js, css "compact header"). -->
+    <button id="btn-more" class="btn btn-more" type="button" aria-haspopup="menu" aria-expanded="false" aria-controls="tb-menu" aria-label="更多：分享、帮助、资料手册"><span>更多</span><span class="more-caret" aria-hidden="true"></span></button>
+    <div id="tb-menu" class="tb-buttons">
+      <button id="btn-share" class="btn" aria-haspopup="dialog" aria-expanded="false" aria-label="分享当前视图" title="分享：复制链接或下载图片"></button>
+      <button id="btn-help" class="btn btn-icon" aria-label="键盘和鼠标操作说明" title="帮助（?）"></button>
+      <button id="btn-pedia" class="btn" aria-label="打开资料手册" title="每个数字的含义和来源"></button>
+      <!-- Pages beside the map: plain links (no script). -->
+      <a class="tb-link tb-link-first" href="rank/" title="各项指标的城市排行">城市排行</a>
+      <a class="tb-link" href="data/" title="开放数据：CSV 和 JSON">开放数据</a>
+      <a class="tb-link" href="c/" title="全部城市的页面">全部城市</a>
+      <a class="tb-link" href="en/" lang="en" hreflang="en" title="English pages: data and rankings">English</a>
+    </div>
+  </header>
+
+  <canvas id="map" role="img" aria-label="中国六边形地图"></canvas>
+
+  <div id="tooltip" class="tooltip" hidden></div>
+  <aside id="city-panel" class="panel" hidden role="region" aria-label="详情"></aside>
+
+  <div id="lens-area">
+    <div id="lens-picker" class="panel lens-picker" hidden role="dialog" aria-label="选择视图"></div>
+    <div id="legend" class="panel legend" hidden role="group" aria-label="视图图例"></div>
+    <div id="lens-dock" class="panel lens-dock" role="toolbar" aria-label="地图视图">
+      <button id="btn-res" class="lens-btn res-toggle" aria-pressed="true" aria-label="地块上的资源（R）" title="显示或隐藏地块上的资源（R）" hidden></button>
+      <div id="lens-quick" class="lens-quick"></div>
+      <button id="btn-lenses" class="lens-btn lens-more" aria-haspopup="dialog" aria-expanded="false" aria-controls="lens-picker"></button>
+    </div>
+  </div>
+
+  <div id="minimap-wrap" class="panel"><canvas id="minimap" aria-label="小地图：点击跳转" role="img"></canvas></div>
+  <button id="btn-minimap" class="panel minimap-toggle" aria-pressed="false" aria-controls="minimap-wrap" aria-label="小地图"></button>
+
+  <div id="search-results" class="panel search-results" role="listbox" aria-label="搜索结果" hidden></div>
+  <div id="share-pop" class="panel share-pop" role="dialog" aria-label="分享" hidden></div>
+  <div id="yield-report" class="panel yield-report" role="dialog" aria-label="全国报告" tabindex="-1" hidden></div>
+  <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+  <div id="announce" class="sr-only" aria-live="polite" aria-atomic="true"></div>
+
+  <div id="pedia" class="modal" hidden>
+    <div class="modal-card panel" role="dialog" aria-modal="true" aria-label="资料手册">
+      <button class="close icon-btn" data-close aria-label="关闭资料手册">✕</button>
+      <nav id="pedia-nav" aria-label="资料手册目录"></nav>
+      <article id="pedia-body"></article>
+    </div>
+  </div>
+
+  <div id="help" class="modal" hidden>
+    <div class="help-card panel" role="dialog" aria-modal="true" aria-labelledby="help-title"></div>
+  </div>
+
+  <!-- Opening screen (js/ext/opening/). Shown on a plain visit; a link that carries a view (#...) goes straight to the
+       map. It sits above #loading, and hides if loading fails so the error text can be read. -->
+  <div id="opening" class="opening" role="dialog" aria-modal="true" aria-labelledby="op-title">
+    <div class="op-art" aria-hidden="true"></div>
+    <div class="op-shade" aria-hidden="true"></div>
+    <div class="op-body">
+      <p class="op-over">真实数据 · 六边形地图</p>
+      <h1 id="op-title" class="op-title">中国策略地图</h1>
+      <div class="op-rule" aria-hidden="true"><span></span><i>◆</i><span></span></div>
+      <p class="op-ask">你的家乡，在这张图上是什么样？</p>
+      <p id="op-status" class="op-status" role="status">正在载入地图…</p>
+      <form id="op-form" class="op-form" hidden autocomplete="off">
+        <div class="op-field">
+          <input id="op-input" type="search" placeholder="输入家乡，汉字或拼音都行" spellcheck="false" enterkeyhint="go"
+            role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="op-results" aria-label="输入家乡的城市或省份">
+          <div id="op-results" class="op-results" role="listbox" aria-label="匹配的地方" hidden></div>
+        </div>
+        <button type="submit" class="op-go">从家乡开始</button>
+        <button type="button" id="op-back" class="op-alt" hidden></button>
+        <button type="button" id="op-skip" class="op-alt">直接看全国</button>
+      </form>
+      <p id="op-counts" class="op-counts"></p>
+    </div>
+    <p class="op-foot">数据来自国家统计局等公开来源，缺的写“无数据” · 地图底稿：Andrej Karpathy 的 usaciv（MIT 许可）· 题图是人工智能生成的画</p>
+  </div>
+  <!-- 5 Dec 2026: no opening screen, straight to the map. The screen is parked, not deleted. -->
+  <script>document.getElementById("opening").remove();</script>
+  <!-- Loading screen: a picture of the map's first view, one status line naming the real stage and the kilobytes received.
+       js/main.js fades it out when the map is drawn (class "done") and sets class "error" with the message in #ld-status on a failure. -->
+  <style>
+    #loading { position: fixed; inset: 0; z-index: 50; overflow: hidden; background: #0c2238; color: var(--gold-bright, #ecd08e); font-family: var(--serif, serif); opacity: 1; transition: opacity .4s ease; }
+    #loading.done { opacity: 0; pointer-events: none; }
+    #loading .ld-pic { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; opacity: .55; transition: opacity .4s ease; }
+    #loading .ld-sweep { position: absolute; inset: 0; background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='28' height='49'%3E%3Cpath d='M13.99 9.25l13 7.5v15l-13 7.5L1 31.75v-15l12.99-7.5zM3 17.9v12.7l10.99 6.34 11-6.35V17.9l-11-6.34L3 17.9zM0 15l12.98-7.5V0h-2v6.35L0 12.69v2.3zm0 18.5L12.98 41v8h-2v-6.85L0 35.81v-2.3zM15 0v7.5L27.99 15H28v-2.31h-.01L17 6.35V0h-2zm0 49v-8l12.99-7.5H28v2.31h-.01L17 42.15V49h-2z' fill='%23ecd08e' fill-opacity='.55'/%3E%3C/svg%3E");
+      -webkit-mask-image: linear-gradient(105deg, transparent 38%, #000 50%, transparent 62%); mask-image: linear-gradient(105deg, transparent 38%, #000 50%, transparent 62%);
+      -webkit-mask-size: 300% 100%; mask-size: 300% 100%; -webkit-mask-repeat: no-repeat; mask-repeat: no-repeat; animation: ld-sweep 5s linear infinite; }
+    @keyframes ld-sweep { from { -webkit-mask-position: 100% 0; mask-position: 100% 0; } to { -webkit-mask-position: 0 0; mask-position: 0 0; } }
+    #loading .ld-foot { position: absolute; left: 0; right: 0; bottom: 0; padding: 0 20px calc(28px + env(safe-area-inset-bottom, 0px)); display: flex; flex-direction: column; align-items: center; gap: 10px; text-align: center; background: linear-gradient(to top, rgba(12,34,56,.9), rgba(12,34,56,0)); padding-top: 70px; }
+    #loading .ld-brand { display: flex; align-items: center; font-weight: bold; font-size: 20px; }
+    #loading .ld-emblem { display: inline-grid; place-items: center; width: 24px; height: 24px; border-radius: 50%; background: #2a4d8f; border: 1px solid var(--gold, #c9a45c); color: #fff; font-size: 13px; margin-right: 8px; }
+    #ld-status { margin: 0; font-size: 15px; color: var(--ink, #efe4c6); }
+    #loading.error .ld-pic { opacity: .18; }
+    #loading.error .ld-sweep { display: none; }
+    #loading.error #ld-status { position: absolute; left: 0; right: 0; top: 50%; transform: translateY(-50%); padding: 0 28px; line-height: 1.6; }
+    @media (prefers-reduced-motion: reduce) { #loading .ld-sweep { display: none; } #loading, #loading .ld-pic { transition-duration: .01s; } }
+  </style>
+  <div id="loading" role="status">
+    <picture>
+      <source media="(max-width: 700px)" srcset="img/loading/phone.webp">
+      <img class="ld-pic" src="img/loading/desktop.webp" alt="" width="1280" height="800" fetchpriority="high" decoding="async">
+    </picture>
+    <div class="ld-sweep" aria-hidden="true"></div>
+    <div class="ld-foot">
+      <div class="ld-brand"><span class="ld-emblem" aria-hidden="true">★</span><span class="ld-name">中国</span></div>
+      <p id="ld-status">正在载入程序…</p>
+    </div>
+  </div>
+  <script>
+    // Loading status from Resource Timing: the stage is the first thing still missing, the kilobytes are what has arrived
+    // (a file counts once it has finished). No percentage; nothing here predicts anything.
+    (function () {
+      // Preload the six files main() awaits before the first frame (the loadJSON calls in js/main.js; test_loading_screen.py keeps
+      // this list equal to them), so they start now instead of after the module chain. Added here, not in <head>: this script runs
+      // once style.css has arrived, and a head preload takes bandwidth from that file (measured on Slow 4G: first paint 1.3 s -> 2.4 s).
+      ["world", "cities", "nation", "lenses", "sources", "states"].forEach(function (n) {
+        var l = document.createElement("link");
+        l.rel = "preload"; l.as = "fetch"; l.crossOrigin = "anonymous"; l.setAttribute("fetchpriority", "low"); l.href = "data/" + n + ".json";
+        document.head.appendChild(l);
+      });
+      var el = document.getElementById("ld-status"), box = document.getElementById("loading"), bytes = 0, done = {}, main = false;
+      if (!el || !window.PerformanceObserver) return;
+      function paint() {
+        if (!document.body.contains(box) || box.classList.contains("error")) return;
+        var stage = !main ? "载入程序" : !(done.world && done.cities && done.nation) ? "载入城市数据" : "载入图层";
+        el.textContent = stage + (bytes ? " · 已收到 " + Math.round(bytes / 1024) + " KB" : "…");
+      }
+      window.__loadStage = function () { main = true; paint(); }; // js/main.js calls this once its modules have loaded
+      new PerformanceObserver(function (list) {
+        list.getEntries().forEach(function (e) {
+          bytes += e.transferSize || e.encodedBodySize || 0;
+          var m = /\/data\/([a-z0-9_-]+)\.json(?:$|\?)/.exec(e.name);
+          if (m) done[m[1]] = 1;
+        });
+        paint();
+      }).observe({ type: "resource", buffered: true });
+    })();
+  </script>
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>

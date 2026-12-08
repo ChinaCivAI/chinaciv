@@ -1,0 +1,148 @@
+﻿名城名称,批次或批复日期,批复文号,省,地级代码,地级名称,是否县级单位,归属依据,来源直链
+承德,第一批,,河北省,130800,承德市,否,名称即地级单位(或直辖市)「承德市」;地级代码取自prefectures_geo.csv,https://www.ncha.gov.cn/col/col2269/index.html
+北京,第一批,,北京市,110000,北京市,否,名称即地级单位(或直辖市)「北京市」;地级代码取自prefectures_geo.csv,https://www.ncha.gov.cn/col/col2269/index.html
+大同,第一批,,山西省,140200,大同市,否,名称即地级单位(或直辖市)「大同市」;地级代码取自prefectures_geo.csv,https://www.ncha.gov.cn/col/col2269/index.html
+南京,第一批,,江苏省,320100,南京市,否,名称即地级单位(或直辖市)「南京市」;地级代码取自prefectures_geo.csv,https://www.ncha.gov.cn/col/col2269/index.html
+泉州,第一批,,福建省,350500,泉州市,否,名称即地级单位(或直辖市)「泉州市」;地级代码取自prefectures_geo.csv,https://www.ncha.gov.cn/col/col2269/index.html
+景德镇,第一批,,江西省,360200,景德镇市,否,名称即地级单位(或直辖市)「景德镇市」;地级代码取自prefectures_geo.csv,https://www.ncha.gov.cn/col/col2269/index.html
+曲阜,第一批,,山东省,370800,济宁市,是,"「曲阜」为县级单位(县/县级市/区),今隶属济宁市;隶属关系按现行行政区划(自知,未取得统计局区划代码表核对);地级代码取自prefectures_geo.csv",https://www.ncha.gov.cn/col/col2269/index.html
+洛阳,第一批,,河南省,410300,洛阳市,否,名称即地级单位(或直辖市)「洛阳市」;地级代码取自prefectures_geo.csv,https://www.ncha.gov.cn/col/col2269/index.html
+开封,第一批,,河南省,410200,开封市,否,名称即地级单位(或直辖市)「开封市」;地级代码取自prefectures_geo.csv,https://www.ncha.gov.cn/col/col2269/index.html
+扬州,第一批,,江苏省,321000,扬州市,否,名称即地级单位(或直辖市)「扬州市」;地级代码取自prefectures_geo.csv,https://www.ncha.gov.cn/col/col2269/index.html
+杭州,第一批,,浙江省,330100,杭州市,否,名称即地级单位(或直辖市)「杭州市」;地级代码取自prefectures_geo.csv,https://www.ncha.gov.cn/col/col2269/index.html
+绍兴,第一批,,浙江省,330600,绍兴市,否,名称即地级单位(或直辖市)「绍兴市」;地级代码取自prefectures_geo.csv,https://www.ncha.gov.cn/col/col2269/index.html
+江陵,第一批,,湖北省,421000,荆州市,是,"「江陵」为县级单位(县/县级市/区),今隶属荆州市;隶属关系按现行行政区划(自知,未取得统计局区划代码表核对);地级代码取自prefectures_geo.csv;「江陵」为旧县名,今荆州市下设荆州区与江陵县,二者同属荆州市,故地级归属唯一",https://www.ncha.gov.cn/col/col2269/index.html
+长沙,第一批,,湖南省,430100,长沙市,否,名称即地级单位(或直辖市)「长沙市」;地级代码取自prefectures_geo.csv,https://www.ncha.gov.cn/col/col2269/index.html
+广州,第一批,,广东省,440100,广州市,否,名称即地级单位(或直辖市)「广州市」;地级代码取自prefectures_geo.csv,https://www.ncha.gov.cn/col/col2269/index.html
+桂林,第一批,,广西壮族自治区,450300,桂林市,否,名称即地级单位(或直辖市)「桂林市」;地级代码取自prefectures_geo.csv,https://www.ncha.gov.cn/col/col2269/index.html
+成都,第一批,,四川省,510100,成都市,否,名称即地级单位(或直辖市)「成都市」;地级代码取自prefectures_geo.csv,https://www.ncha.gov.cn/col/col2269/index.html
+遵义,第一批,,贵州省,520300,遵义市,否,名称即地级单位(或直辖市)「遵义市」;地级代码取自prefectures_geo.csv,https://www.ncha.gov.cn/col/col2269/index.html
+昆明,第一批,,云南省,530100,昆明市,否,名称即地级单位(或直辖市)「昆明市」;地级代码取自prefectures_geo.csv,https://www.ncha.gov.cn/col/col2269/index.html
+大理,第一批,,云南省,532900,大理白族自治州,是,"「大理」为县级单位(县/县级市/区),今隶属大理白族自治州;隶属关系按现行行政区划(自知,未取得统计局区划代码表核对);地级代码取自prefectures_geo.csv",https://www.ncha.gov.cn/col/col2269/index.html
+拉萨,第一批,,西藏自治区,540100,拉萨市,否,名称即地级单位(或直辖市)「拉萨市」;地级代码取自prefectures_geo.csv,https://www.ncha.gov.cn/col/col2269/index.html
+西安,第一批,,陕西省,610100,西安市,否,名称即地级单位(或直辖市)「西安市」;地级代码取自prefectures_geo.csv,https://www.ncha.gov.cn/col/col2269/index.html
+延安,第一批,,陕西省,610600,延安市,否,名称即地级单位(或直辖市)「延安市」;地级代码取自prefectures_geo.csv,https://www.ncha.gov.cn/col/col2269/index.html
+苏州,第一批,,江苏省,320500,苏州市,否,名称即地级单位(或直辖市)「苏州市」;地级代码取自prefectures_geo.csv,https://www.ncha.gov.cn/col/col2269/index.html
+天津,第二批,,天津市,120000,天津市,否,名称即地级单位(或直辖市)「天津市」;地级代码取自prefectures_geo.csv,https://www.ncha.gov.cn/col/col2269/index.html
+保定,第二批,,河北省,130600,保定市,否,名称即地级单位(或直辖市)「保定市」;地级代码取自prefectures_geo.csv,https://www.ncha.gov.cn/col/col2269/index.html
+丽江,第二批,,云南省,530700,丽江市,否,"名称即地级单位(或直辖市)「丽江市」;地级代码取自prefectures_geo.csv;名称同地级丽江市;当年所指为丽江县(今古城区),今属丽江市,故地级归属唯一;「是否县级单位」按今名称判定",https://www.ncha.gov.cn/col/col2269/index.html
+日喀则,第二批,,西藏自治区,540200,日喀则市,否,名称即地级单位(或直辖市)「日喀则市」;地级代码取自prefectures_geo.csv,https://www.ncha.gov.cn/col/col2269/index.html
+韩城,第二批,,陕西省,610500,渭南市,是,"「韩城」为县级单位(县/县级市/区),今隶属渭南市;隶属关系按现行行政区划(自知,未取得统计局区划代码表核对);地级代码取自prefectures_geo.csv",https://www.ncha.gov.cn/col/col2269/index.html
+榆林,第二批,,陕西省,610800,榆林市,否,名称即地级单位(或直辖市)「榆林市」;地级代码取自prefectures_geo.csv,https://www.ncha.gov.cn/col/col2269/index.html
+张掖,第二批,,甘肃省,620700,张掖市,否,名称即地级单位(或直辖市)「张掖市」;地级代码取自prefectures_geo.csv,https://www.ncha.gov.cn/col/col2269/index.html
+敦煌,第二批,,甘肃省,620900,酒泉市,是,"「敦煌」为县级单位(县/县级市/区),今隶属酒泉市;隶属关系按现行行政区划(自知,未取得统计局区划代码表核对);地级代码取自prefectures_geo.csv",https://www.ncha.gov.cn/col/col2269/index.html
+银川,第二批,,宁夏回族自治区,640100,银川市,否,名称即地级单位(或直辖市)「银川市」;地级代码取自prefectures_geo.csv,https://www.ncha.gov.cn/col/col2269/index.html
+喀什,第二批,,新疆维吾尔自治区,653100,喀什地区,是,"「喀什」为县级单位(县/县级市/区),今隶属喀什地区;隶属关系按现行行政区划(自知,未取得统计局区划代码表核对);地级代码取自prefectures_geo.csv",https://www.ncha.gov.cn/col/col2269/index.html
+武威,第二批,,甘肃省,620600,武威市,否,名称即地级单位(或直辖市)「武威市」;地级代码取自prefectures_geo.csv,https://www.ncha.gov.cn/col/col2269/index.html
+呼和浩特,第二批,,内蒙古自治区,150100,呼和浩特市,否,名称即地级单位(或直辖市)「呼和浩特市」;地级代码取自prefectures_geo.csv,https://www.ncha.gov.cn/col/col2269/index.html
+上海,第二批,,上海市,310000,上海市,否,名称即地级单位(或直辖市)「上海市」;地级代码取自prefectures_geo.csv,https://www.ncha.gov.cn/col/col2269/index.html
+徐州,第二批,,江苏省,320300,徐州市,否,名称即地级单位(或直辖市)「徐州市」;地级代码取自prefectures_geo.csv,https://www.ncha.gov.cn/col/col2269/index.html
+平遥,第二批,,山西省,140700,晋中市,是,"「平遥」为县级单位(县/县级市/区),今隶属晋中市;隶属关系按现行行政区划(自知,未取得统计局区划代码表核对);地级代码取自prefectures_geo.csv",https://www.ncha.gov.cn/col/col2269/index.html
+沈阳,第二批,,辽宁省,210100,沈阳市,否,名称即地级单位(或直辖市)「沈阳市」;地级代码取自prefectures_geo.csv,https://www.ncha.gov.cn/col/col2269/index.html
+镇江,第二批,,江苏省,321100,镇江市,否,名称即地级单位(或直辖市)「镇江市」;地级代码取自prefectures_geo.csv,https://www.ncha.gov.cn/col/col2269/index.html
+常熟,第二批,,江苏省,320500,苏州市,是,"「常熟」为县级单位(县/县级市/区),今隶属苏州市;隶属关系按现行行政区划(自知,未取得统计局区划代码表核对);地级代码取自prefectures_geo.csv",https://www.ncha.gov.cn/col/col2269/index.html
+淮安,第二批,,江苏省,320800,淮安市,否,名称即地级单位(或直辖市)「淮安市」;地级代码取自prefectures_geo.csv,https://www.ncha.gov.cn/col/col2269/index.html
+宁波,第二批,,浙江省,330200,宁波市,否,名称即地级单位(或直辖市)「宁波市」;地级代码取自prefectures_geo.csv,https://www.ncha.gov.cn/col/col2269/index.html
+歙县,第二批,,安徽省,341000,黄山市,是,"「歙县」为县级单位(县/县级市/区),今隶属黄山市;隶属关系按现行行政区划(自知,未取得统计局区划代码表核对);地级代码取自prefectures_geo.csv",https://www.ncha.gov.cn/col/col2269/index.html
+寿县,第二批,,安徽省,340400,淮南市,是,"「寿县」为县级单位(县/县级市/区),今隶属淮南市;更正:原表误为六安市(341500),按民政部2023年县以上行政区划代码表,寿县340422隶属淮南市(3404);地级代码取自prefectures_geo.csv",https://www.ncha.gov.cn/col/col2269/index.html
+亳州,第二批,,安徽省,341600,亳州市,否,名称即地级单位(或直辖市)「亳州市」;地级代码取自prefectures_geo.csv,https://www.ncha.gov.cn/col/col2269/index.html
+福州,第二批,,福建省,350100,福州市,否,名称即地级单位(或直辖市)「福州市」;地级代码取自prefectures_geo.csv,https://www.ncha.gov.cn/col/col2269/index.html
+漳州,第二批,,福建省,350600,漳州市,否,名称即地级单位(或直辖市)「漳州市」;地级代码取自prefectures_geo.csv,https://www.ncha.gov.cn/col/col2269/index.html
+南昌,第二批,,江西省,360100,南昌市,否,名称即地级单位(或直辖市)「南昌市」;地级代码取自prefectures_geo.csv,https://www.ncha.gov.cn/col/col2269/index.html
+济南,第二批,,山东省,370100,济南市,否,名称即地级单位(或直辖市)「济南市」;地级代码取自prefectures_geo.csv,https://www.ncha.gov.cn/col/col2269/index.html
+安阳,第二批,,河南省,410500,安阳市,否,名称即地级单位(或直辖市)「安阳市」;地级代码取自prefectures_geo.csv,https://www.ncha.gov.cn/col/col2269/index.html
+南阳,第二批,,河南省,411300,南阳市,否,名称即地级单位(或直辖市)「南阳市」;地级代码取自prefectures_geo.csv,https://www.ncha.gov.cn/col/col2269/index.html
+商丘,第二批,,河南省,411400,商丘市,否,名称即地级单位(或直辖市)「商丘市」;地级代码取自prefectures_geo.csv,https://www.ncha.gov.cn/col/col2269/index.html
+武汉,第二批,,湖北省,420100,武汉市,否,名称即地级单位(或直辖市)「武汉市」;地级代码取自prefectures_geo.csv,https://www.ncha.gov.cn/col/col2269/index.html
+襄樊,第二批,,湖北省,420600,襄阳市,否,"名称即地级单位(或直辖市)「襄阳市」;地级代码取自prefectures_geo.csv;「襄樊」为旧名,2010年改称襄阳市,同一地级单位",https://www.ncha.gov.cn/col/col2269/index.html
+潮州,第二批,,广东省,445100,潮州市,否,名称即地级单位(或直辖市)「潮州市」;地级代码取自prefectures_geo.csv,https://www.ncha.gov.cn/col/col2269/index.html
+重庆,第二批,,重庆市,500000,重庆市,否,名称即地级单位(或直辖市)「重庆市」;地级代码取自prefectures_geo.csv,https://www.ncha.gov.cn/col/col2269/index.html
+阆中,第二批,,四川省,511300,南充市,是,"「阆中」为县级单位(县/县级市/区),今隶属南充市;隶属关系按现行行政区划(自知,未取得统计局区划代码表核对);地级代码取自prefectures_geo.csv",https://www.ncha.gov.cn/col/col2269/index.html
+宜宾,第二批,,四川省,511500,宜宾市,否,名称即地级单位(或直辖市)「宜宾市」;地级代码取自prefectures_geo.csv,https://www.ncha.gov.cn/col/col2269/index.html
+自贡,第二批,,四川省,510300,自贡市,否,名称即地级单位(或直辖市)「自贡市」;地级代码取自prefectures_geo.csv,https://www.ncha.gov.cn/col/col2269/index.html
+镇远,第二批,,贵州省,522600,黔东南苗族侗族自治州,是,"「镇远」为县级单位(县/县级市/区),今隶属黔东南苗族侗族自治州;隶属关系按现行行政区划(自知,未取得统计局区划代码表核对);地级代码取自prefectures_geo.csv",https://www.ncha.gov.cn/col/col2269/index.html
+正定,第三批,,河北省,130100,石家庄市,是,"「正定」为县级单位(县/县级市/区),今隶属石家庄市;隶属关系按现行行政区划(自知,未取得统计局区划代码表核对);地级代码取自prefectures_geo.csv",https://www.ncha.gov.cn/col/col2269/index.html
+邯郸,第三批,,河北省,130400,邯郸市,否,名称即地级单位(或直辖市)「邯郸市」;地级代码取自prefectures_geo.csv,https://www.ncha.gov.cn/col/col2269/index.html
+琼山,第三批,,海南省,460100,海口市,是,"「琼山」为县级单位(县/县级市/区),今隶属海口市;隶属关系按现行行政区划(自知,未取得统计局区划代码表核对);地级代码取自prefectures_geo.csv;「琼山」现为海口市琼山区,地级归属唯一",https://www.ncha.gov.cn/col/col2269/index.html
+乐山,第三批,,四川省,511100,乐山市,否,名称即地级单位(或直辖市)「乐山市」;地级代码取自prefectures_geo.csv,https://www.ncha.gov.cn/col/col2269/index.html
+都江堰,第三批,,四川省,510100,成都市,是,"「都江堰」为县级单位(县/县级市/区),今隶属成都市;隶属关系按现行行政区划(自知,未取得统计局区划代码表核对);地级代码取自prefectures_geo.csv",https://www.ncha.gov.cn/col/col2269/index.html
+泸州,第三批,,四川省,510500,泸州市,否,名称即地级单位(或直辖市)「泸州市」;地级代码取自prefectures_geo.csv,https://www.ncha.gov.cn/col/col2269/index.html
+建水,第三批,,云南省,532500,红河哈尼族彝族自治州,是,"「建水」为县级单位(县/县级市/区),今隶属红河哈尼族彝族自治州;隶属关系按现行行政区划(自知,未取得统计局区划代码表核对);地级代码取自prefectures_geo.csv",https://www.ncha.gov.cn/col/col2269/index.html
+巍山,第三批,,云南省,532900,大理白族自治州,是,"「巍山」为县级单位(县/县级市/区),今隶属大理白族自治州;隶属关系按现行行政区划(自知,未取得统计局区划代码表核对);地级代码取自prefectures_geo.csv",https://www.ncha.gov.cn/col/col2269/index.html
+江孜,第三批,,西藏自治区,540200,日喀则市,是,"「江孜」为县级单位(县/县级市/区),今隶属日喀则市;隶属关系按现行行政区划(自知,未取得统计局区划代码表核对);地级代码取自prefectures_geo.csv",https://www.ncha.gov.cn/col/col2269/index.html
+咸阳,第三批,,陕西省,610400,咸阳市,否,名称即地级单位(或直辖市)「咸阳市」;地级代码取自prefectures_geo.csv,https://www.ncha.gov.cn/col/col2269/index.html
+汉中,第三批,,陕西省,610700,汉中市,否,名称即地级单位(或直辖市)「汉中市」;地级代码取自prefectures_geo.csv,https://www.ncha.gov.cn/col/col2269/index.html
+天水,第三批,,甘肃省,620500,天水市,否,名称即地级单位(或直辖市)「天水市」;地级代码取自prefectures_geo.csv,https://www.ncha.gov.cn/col/col2269/index.html
+同仁,第三批,,青海省,632300,黄南藏族自治州,是,"「同仁」为县级单位(县/县级市/区),今隶属黄南藏族自治州;隶属关系按现行行政区划(自知,未取得统计局区划代码表核对);地级代码取自prefectures_geo.csv",https://www.ncha.gov.cn/col/col2269/index.html
+新绛,第三批,,山西省,140800,运城市,是,"「新绛」为县级单位(县/县级市/区),今隶属运城市;隶属关系按现行行政区划(自知,未取得统计局区划代码表核对);地级代码取自prefectures_geo.csv",https://www.ncha.gov.cn/col/col2269/index.html
+代县,第三批,,山西省,140900,忻州市,是,"「代县」为县级单位(县/县级市/区),今隶属忻州市;隶属关系按现行行政区划(自知,未取得统计局区划代码表核对);地级代码取自prefectures_geo.csv",https://www.ncha.gov.cn/col/col2269/index.html
+祁县,第三批,,山西省,140700,晋中市,是,"「祁县」为县级单位(县/县级市/区),今隶属晋中市;隶属关系按现行行政区划(自知,未取得统计局区划代码表核对);地级代码取自prefectures_geo.csv",https://www.ncha.gov.cn/col/col2269/index.html
+吉林,第三批,,吉林省,220200,吉林市,否,名称即地级单位(或直辖市)「吉林市」;地级代码取自prefectures_geo.csv,https://www.ncha.gov.cn/col/col2269/index.html
+哈尔滨,第三批,,黑龙江省,230100,哈尔滨市,否,名称即地级单位(或直辖市)「哈尔滨市」;地级代码取自prefectures_geo.csv,https://www.ncha.gov.cn/col/col2269/index.html
+集安,第三批,,吉林省,220500,通化市,是,"「集安」为县级单位(县/县级市/区),今隶属通化市;隶属关系按现行行政区划(自知,未取得统计局区划代码表核对);地级代码取自prefectures_geo.csv",https://www.ncha.gov.cn/col/col2269/index.html
+衢州,第三批,,浙江省,330800,衢州市,否,名称即地级单位(或直辖市)「衢州市」;地级代码取自prefectures_geo.csv,https://www.ncha.gov.cn/col/col2269/index.html
+临海,第三批,,浙江省,331000,台州市,是,"「临海」为县级单位(县/县级市/区),今隶属台州市;隶属关系按现行行政区划(自知,未取得统计局区划代码表核对);地级代码取自prefectures_geo.csv",https://www.ncha.gov.cn/col/col2269/index.html
+长汀,第三批,,福建省,350800,龙岩市,是,"「长汀」为县级单位(县/县级市/区),今隶属龙岩市;隶属关系按现行行政区划(自知,未取得统计局区划代码表核对);地级代码取自prefectures_geo.csv",https://www.ncha.gov.cn/col/col2269/index.html
+赣州,第三批,,江西省,360700,赣州市,否,名称即地级单位(或直辖市)「赣州市」;地级代码取自prefectures_geo.csv,https://www.ncha.gov.cn/col/col2269/index.html
+青岛,第三批,,山东省,370200,青岛市,否,名称即地级单位(或直辖市)「青岛市」;地级代码取自prefectures_geo.csv,https://www.ncha.gov.cn/col/col2269/index.html
+聊城,第三批,,山东省,371500,聊城市,否,名称即地级单位(或直辖市)「聊城市」;地级代码取自prefectures_geo.csv,https://www.ncha.gov.cn/col/col2269/index.html
+邹城,第三批,,山东省,370800,济宁市,是,"「邹城」为县级单位(县/县级市/区),今隶属济宁市;隶属关系按现行行政区划(自知,未取得统计局区划代码表核对);地级代码取自prefectures_geo.csv",https://www.ncha.gov.cn/col/col2269/index.html
+淄博,第三批,,山东省,370300,淄博市,否,名称即地级单位(或直辖市)「淄博市」;地级代码取自prefectures_geo.csv,https://www.ncha.gov.cn/col/col2269/index.html
+郑州,第三批,,河南省,410100,郑州市,否,名称即地级单位(或直辖市)「郑州市」;地级代码取自prefectures_geo.csv,https://www.ncha.gov.cn/col/col2269/index.html
+浚县,第三批,,河南省,410600,鹤壁市,是,"「浚县」为县级单位(县/县级市/区),今隶属鹤壁市;隶属关系按现行行政区划(自知,未取得统计局区划代码表核对);地级代码取自prefectures_geo.csv",https://www.ncha.gov.cn/col/col2269/index.html
+随州,第三批,,湖北省,421300,随州市,否,名称即地级单位(或直辖市)「随州市」;地级代码取自prefectures_geo.csv,https://www.ncha.gov.cn/col/col2269/index.html
+钟祥,第三批,,湖北省,420800,荆门市,是,"「钟祥」为县级单位(县/县级市/区),今隶属荆门市;隶属关系按现行行政区划(自知,未取得统计局区划代码表核对);地级代码取自prefectures_geo.csv",https://www.ncha.gov.cn/col/col2269/index.html
+岳阳,第三批,,湖南省,430600,岳阳市,否,名称即地级单位(或直辖市)「岳阳市」;地级代码取自prefectures_geo.csv,https://www.ncha.gov.cn/col/col2269/index.html
+肇庆,第三批,,广东省,441200,肇庆市,否,名称即地级单位(或直辖市)「肇庆市」;地级代码取自prefectures_geo.csv,https://www.ncha.gov.cn/col/col2269/index.html
+佛山,第三批,,广东省,440600,佛山市,否,名称即地级单位(或直辖市)「佛山市」;地级代码取自prefectures_geo.csv,https://www.ncha.gov.cn/col/col2269/index.html
+梅州,第三批,,广东省,441400,梅州市,否,名称即地级单位(或直辖市)「梅州市」;地级代码取自prefectures_geo.csv,https://www.ncha.gov.cn/col/col2269/index.html
+雷州,第三批,,广东省,440800,湛江市,是,"「雷州」为县级单位(县/县级市/区),今隶属湛江市;隶属关系按现行行政区划(自知,未取得统计局区划代码表核对);地级代码取自prefectures_geo.csv",https://www.ncha.gov.cn/col/col2269/index.html
+柳州,第三批,,广西壮族自治区,450200,柳州市,否,名称即地级单位(或直辖市)「柳州市」;地级代码取自prefectures_geo.csv,https://www.ncha.gov.cn/col/col2269/index.html
+无锡,增补(国务院批复成文日期2007年09月15日),国函〔2007〕89号,江苏省,320200,无锡市,否,名称即地级单位(或直辖市)「无锡市」;地级代码取自prefectures_geo.csv,https://www.ncha.gov.cn/col/col2269/index.html ; https://www.gov.cn/zhengce/zhengceku/2008-03/28/content_5629.htm
+南通,增补(国务院批复成文日期2009年01月02日),国函〔2009〕2号,江苏省,320600,南通市,否,名称即地级单位(或直辖市)「南通市」;地级代码取自prefectures_geo.csv,https://www.ncha.gov.cn/col/col2269/index.html ; https://www.gov.cn/zhengce/zhengceku/2009-01/07/content_5830.htm
+安庆,增补(国务院批复成文日期2005年04月14日),国函〔2005〕28号,安徽省,340800,安庆市,否,名称即地级单位(或直辖市)「安庆市」;地级代码取自prefectures_geo.csv,https://www.ncha.gov.cn/col/col2269/index.html ; https://www.gov.cn/zhengce/zhengceku/2008-03/28/content_5673.htm
+绩溪县,增补(国务院批复成文日期2007年03月18日),国函〔2007〕29号,安徽省,341800,宣城市,是,"「绩溪县」为县级单位(县/县级市/区),今隶属宣城市;隶属关系按现行行政区划(自知,未取得统计局区划代码表核对);地级代码取自prefectures_geo.csv",https://www.ncha.gov.cn/col/col2269/index.html ; https://www.gov.cn/zhengce/zhengceku/2008-03/28/content_5866.htm
+宜兴,增补(国务院批复成文日期2011年01月24日),国函〔2011〕9号,江苏省,320200,无锡市,是,"「宜兴」为县级单位(县/县级市/区),今隶属无锡市;隶属关系按现行行政区划(自知,未取得统计局区划代码表核对);地级代码取自prefectures_geo.csv",https://www.ncha.gov.cn/col/col2269/index.html ; https://www.gov.cn/zhengce/zhengceku/2011-01/27/content_4604.htm
+金华,增补(国务院批复成文日期2007年03月18日),国函〔2007〕28号,浙江省,330700,金华市,否,名称即地级单位(或直辖市)「金华市」;地级代码取自prefectures_geo.csv,https://www.ncha.gov.cn/col/col2269/index.html ; https://www.gov.cn/zhengce/zhengceku/2008-03/28/content_5871.htm
+嘉兴,增补(国务院批复成文日期2011年01月24日),国函〔2011〕10号,浙江省,330400,嘉兴市,否,名称即地级单位(或直辖市)「嘉兴市」;地级代码取自prefectures_geo.csv,https://www.ncha.gov.cn/col/col2269/index.html ; https://www.gov.cn/zhengce/zhengceku/2011-01/27/content_4611.htm
+濮阳,增补(国务院批复成文日期2004年10月01日),国函〔2004〕84号,河南省,410900,濮阳市,否,名称即地级单位(或直辖市)「濮阳市」;地级代码取自prefectures_geo.csv,https://www.ncha.gov.cn/col/col2269/index.html ; https://www.gov.cn/zhengce/zhengceku/2008-03/28/content_5684.htm
+太原,增补(国务院批复成文日期2011年03月14日),国函〔2011〕28号,山西省,140100,太原市,否,名称即地级单位(或直辖市)「太原市」;地级代码取自prefectures_geo.csv,https://www.ncha.gov.cn/col/col2269/index.html ; https://www.gov.cn/zhengce/zhengceku/2011-03/17/content_5815.htm
+泰州,增补(国务院批复成文日期2013年02月10日),国函〔2013〕26号,江苏省,321200,泰州市,否,名称即地级单位(或直辖市)「泰州市」;地级代码取自prefectures_geo.csv,https://www.ncha.gov.cn/col/col2269/index.html ; https://www.gov.cn/zhengce/zhengceku/2013-02/18/content_5775.htm
+泰安,增补(国务院批复成文日期2007年03月09日),国函〔2007〕25号,山东省,370900,泰安市,否,名称即地级单位(或直辖市)「泰安市」;地级代码取自prefectures_geo.csv,https://www.ncha.gov.cn/col/col2269/index.html ; https://www.gov.cn/zhengce/zhengceku/2008-03/28/content_5883.htm
+蓬莱,增补(国务院批复成文日期2011年05月01日),国函〔2011〕49号,山东省,370600,烟台市,是,"「蓬莱」为县级单位(县/县级市/区),今隶属烟台市;隶属关系按现行行政区划(自知,未取得统计局区划代码表核对);地级代码取自prefectures_geo.csv",https://www.ncha.gov.cn/col/col2269/index.html ; https://www.gov.cn/zhengce/zhengceku/2011-05/05/content_5810.htm
+烟台,增补(国务院批复成文日期2013年07月28日),国函〔2013〕83号,山东省,370600,烟台市,否,名称即地级单位(或直辖市)「烟台市」;地级代码取自prefectures_geo.csv,https://www.ncha.gov.cn/col/col2269/index.html ; https://www.gov.cn/zhengce/zhengceku/2013-08/02/content_5767.htm
+中山,增补(国务院批复成文日期2011年03月12日),国函〔2011〕27号,广东省,442000,中山市,否,名称即地级单位(或直辖市)「中山市」;地级代码取自prefectures_geo.csv,https://www.ncha.gov.cn/col/col2269/index.html ; https://www.gov.cn/zhengce/zhengceku/2011-03/17/content_5819.htm
+北海,增补(国务院批复成文日期2010年11月09日),国函〔2010〕121号,广西壮族自治区,450500,北海市,否,名称即地级单位(或直辖市)「北海市」;地级代码取自prefectures_geo.csv,https://www.ncha.gov.cn/col/col2269/index.html ; https://www.gov.cn/zhengce/zhengceku/2010-11/12/content_5611.htm
+山海关区,增补(国务院批复成文日期2001年08月10日),国函〔2001〕90号,河北省,130300,秦皇岛市,是,"「山海关区」为县级单位(县/县级市/区),今隶属秦皇岛市;隶属关系按现行行政区划(自知,未取得统计局区划代码表核对);地级代码取自prefectures_geo.csv",https://www.ncha.gov.cn/col/col2269/index.html ; http://www.gov.cn/gongbao/content/2001/content_61006.htm
+凤凰,增补(国务院批复成文日期2001年12月17日),国函〔2001〕167号,湖南省,433100,湘西土家族苗族自治州,是,"「凤凰」为县级单位(县/县级市/区),今隶属湘西土家族苗族自治州;隶属关系按现行行政区划(自知,未取得统计局区划代码表核对);地级代码取自prefectures_geo.csv",https://www.ncha.gov.cn/col/col2269/index.html ; http://www.gov.cn/gongbao/content/2002/content_61851.htm
+海口,增补(国务院批复成文日期2007年03月13日),国函〔2007〕26号,海南省,460100,海口市,否,名称即地级单位(或直辖市)「海口市」;地级代码取自prefectures_geo.csv,https://www.ncha.gov.cn/col/col2269/index.html ; https://www.gov.cn/zhengce/zhengceku/2008-03/28/content_5878.htm
+会理县,增补(国务院批复成文日期2011年11月02日),国函〔2011〕135号,四川省,513400,凉山彝族自治州,是,"「会理县」为县级单位(县/县级市/区),今隶属凉山彝族自治州;隶属关系按现行行政区划(自知,未取得统计局区划代码表核对);地级代码取自prefectures_geo.csv",https://www.ncha.gov.cn/col/col2269/index.html ; https://www.gov.cn/zhengce/zhengceku/2011-11/08/content_5798.htm
+会泽县,增补(国务院批复成文日期2013年05月18日),国函〔2013〕59号,云南省,530300,曲靖市,是,"「会泽县」为县级单位(县/县级市/区),今隶属曲靖市;隶属关系按现行行政区划(自知,未取得统计局区划代码表核对);地级代码取自prefectures_geo.csv",https://www.ncha.gov.cn/col/col2269/index.html ; https://www.gov.cn/zhengce/zhengceku/2013-05/22/content_5770.htm
+吐鲁番,增补(国务院批复成文日期2007年04月27日),国函〔2007〕42号,新疆维吾尔自治区,650400,吐鲁番市,否,"名称即地级单位(或直辖市)「吐鲁番市」;地级代码取自prefectures_geo.csv;名称同地级吐鲁番市(2015年由地区改市);2007年批复时指县级吐鲁番市(今高昌区),今属吐鲁番市,地级归属唯一;「是否县级单位」按今名称判定",https://www.ncha.gov.cn/col/col2269/index.html ; https://www.gov.cn/zhengce/zhengceku/2008-03/28/content_5851.htm
+特克斯县,增补(国务院批复成文日期2007年05月06日),国函〔2007〕45号,新疆维吾尔自治区,654000,伊犁哈萨克自治州,是,"「特克斯县」为县级单位(县/县级市/区),今隶属伊犁哈萨克自治州;隶属关系按现行行政区划(自知,未取得统计局区划代码表核对);地级代码取自prefectures_geo.csv",https://www.ncha.gov.cn/col/col2269/index.html ; https://www.gov.cn/zhengce/zhengceku/2008-03/28/content_5634.htm
+库车县,增补(国务院批复成文日期2012年03月15日),国函〔2012〕22号,新疆维吾尔自治区,652900,阿克苏地区,是,"「库车县」为县级单位(县/县级市/区),今隶属阿克苏地区;隶属关系按现行行政区划(自知,未取得统计局区划代码表核对);地级代码取自prefectures_geo.csv",https://www.ncha.gov.cn/col/col2269/index.html ; https://www.gov.cn/zhengce/zhengceku/2012-03/20/content_5793.htm
+伊宁,增补(国务院批复成文日期2012年07月03日),国函〔2012〕64号,新疆维吾尔自治区,654000,伊犁哈萨克自治州,是,"「伊宁」为县级单位(县/县级市/区),今隶属伊犁哈萨克自治州;隶属关系按现行行政区划(自知,未取得统计局区划代码表核对);地级代码取自prefectures_geo.csv",https://www.ncha.gov.cn/col/col2269/index.html ; https://www.gov.cn/zhengce/zhengceku/2012-07/03/content_5788.htm
+青州,增补(国务院批复成文日期2013年11月18日),国函〔2013〕120号,山东省,370700,潍坊市,是,"「青州」为县级单位(县/县级市/区),今隶属潍坊市;隶属关系按现行行政区划(自知,未取得统计局区划代码表核对);地级代码取自prefectures_geo.csv",https://www.ncha.gov.cn/col/col2269/index.html ; https://www.gov.cn/zhengce/zhengceku/2013-11/22/content_5757.htm
+湖州,增补(国务院批复成文日期2014年07月14日),国函〔2014〕88号,浙江省,330500,湖州市,否,名称即地级单位(或直辖市)「湖州市」;地级代码取自prefectures_geo.csv,https://www.ncha.gov.cn/col/col2269/index.html ; https://www.gov.cn/zhengce/zhengceku/2014-07/24/content_8939.htm
+齐齐哈尔,增补(国务院批复成文日期2014年08月06日),国函〔2014〕98号,黑龙江省,230200,齐齐哈尔市,否,名称即地级单位(或直辖市)「齐齐哈尔市」;地级代码取自prefectures_geo.csv,https://www.ncha.gov.cn/col/col2269/index.html ; https://www.gov.cn/zhengce/zhengceku/2014-08/15/content_8991.htm
+常州,增补(国务院批复成文日期2015年06月01日),国函〔2015〕93号,江苏省,320400,常州市,否,名称即地级单位(或直辖市)「常州市」;地级代码取自prefectures_geo.csv,https://www.ncha.gov.cn/col/col2269/index.html ; https://www.gov.cn/zhengce/zhengceku/2015-06/11/content_9837.htm
+瑞金,增补(国务院批复成文日期2015年08月11日),国函〔2015〕132号,江西省,360700,赣州市,是,"「瑞金」为县级单位(县/县级市/区),今隶属赣州市;隶属关系按现行行政区划(自知,未取得统计局区划代码表核对);地级代码取自prefectures_geo.csv",https://www.ncha.gov.cn/col/col2269/index.html ; https://www.gov.cn/zhengce/zhengceku/2015-08/19/content_10104.htm
+惠州,增补(国务院批复成文日期2015年10月03日),国函〔2015〕177号,广东省,441300,惠州市,否,名称即地级单位(或直辖市)「惠州市」;地级代码取自prefectures_geo.csv,https://www.ncha.gov.cn/col/col2269/index.html ; https://www.gov.cn/zhengce/zhengceku/2015-10/18/content_10244.htm
+温州,增补(国务院批复成文日期2016年04月22日),国函〔2016〕75号,浙江省,330300,温州市,否,名称即地级单位(或直辖市)「温州市」;地级代码取自prefectures_geo.csv,https://www.ncha.gov.cn/col/col2269/index.html ; https://www.gov.cn/zhengce/zhengceku/2016-05/04/content_5070199.htm
+高邮,增补(国务院批复成文日期2016年11月22日),国函〔2016〕184号,江苏省,321000,扬州市,是,"「高邮」为县级单位(县/县级市/区),今隶属扬州市;隶属关系按现行行政区划(自知,未取得统计局区划代码表核对);地级代码取自prefectures_geo.csv",https://www.ncha.gov.cn/col/col2269/index.html ; https://www.gov.cn/zhengce/zhengceku/2016-11/28/content_5138722.htm
+蔚县,增补(国务院批复成文日期2018年05月02日),国函〔2018〕70号,河北省,130700,张家口市,是,"「蔚县」为县级单位(县/县级市/区),今隶属张家口市;隶属关系按现行行政区划(自知,未取得统计局区划代码表核对);地级代码取自prefectures_geo.csv",https://www.ncha.gov.cn/col/col2269/index.html ; https://www.gov.cn/zhengce/zhengceku/2018-05/10/content_5289771.htm
+长春,增补(国务院批复成文日期2017年10月15日),国函〔2017〕131号,吉林省,220100,长春市,否,名称即地级单位(或直辖市)「长春市」;地级代码取自prefectures_geo.csv,https://www.ncha.gov.cn/col/col2269/index.html ; https://www.gov.cn/zhengce/zhengceku/2017-10/26/content_5234622.htm
+龙泉,增补(国务院批复成文日期2017年07月16日),国函〔2017〕97号,浙江省,331100,丽水市,是,"「龙泉」为县级单位(县/县级市/区),今隶属丽水市;隶属关系按现行行政区划(自知,未取得统计局区划代码表核对);地级代码取自prefectures_geo.csv",https://www.ncha.gov.cn/col/col2269/index.html ; https://www.gov.cn/zhengce/zhengceku/2017-07/21/content_5212296.htm
+永州市,国务院批复成文日期2016年12月16日(国家文物局名录未列),国函〔2016〕205号,湖南省,431100,永州市,否,名称即地级单位(或直辖市)「永州市」;地级代码取自prefectures_geo.csv,https://www.gov.cn/zhengce/zhengceku/2016-12/26/content_5152877.htm
+辽阳市,国务院批复成文日期2020年11月29日(国家文物局名录未列),国函〔2020〕162号,辽宁省,211000,辽阳市,否,名称即地级单位(或直辖市)「辽阳市」;地级代码取自prefectures_geo.csv,https://www.gov.cn/zhengce/zhengceku/2020-12/07/content_5567729.htm
+通海县,国务院批复成文日期2021年03月03日(国家文物局名录未列),国函〔2021〕30号,云南省,530400,玉溪市,是,"「通海」为县级单位(县/县级市/区),今隶属玉溪市;隶属关系按现行行政区划(自知,未取得统计局区划代码表核对);地级代码取自prefectures_geo.csv",https://www.gov.cn/zhengce/zhengceku/2021-03/12/content_5592543.htm
+黟县,国务院批复成文日期2021年06月02日(国家文物局名录未列),国函〔2021〕64号,安徽省,341000,黄山市,是,"「黟县」为县级单位(县/县级市/区),今隶属黄山市;隶属关系按现行行政区划(自知,未取得统计局区划代码表核对);地级代码取自prefectures_geo.csv",https://www.gov.cn/zhengce/zhengceku/2021-06/15/content_5617936.htm
+桐城市,国务院批复成文日期2021年11月07日(国家文物局名录未列),国函〔2021〕113号,安徽省,340800,安庆市,是,"「桐城」为县级单位(县/县级市/区),今隶属安庆市;隶属关系按现行行政区划(自知,未取得统计局区划代码表核对);地级代码取自prefectures_geo.csv",https://www.gov.cn/zhengce/zhengceku/2021-11/12/content_5650412.htm
+抚州市,国务院批复成文日期2022年01月11日(国家文物局名录未列),国函〔2022〕3号,江西省,361000,抚州市,否,名称即地级单位(或直辖市)「抚州市」;地级代码取自prefectures_geo.csv,https://www.gov.cn/zhengce/zhengceku/2022-01/19/content_5669281.htm
+九江市,国务院批复成文日期2022年03月28日(国家文物局名录未列),国函〔2022〕25号,江西省,360400,九江市,否,名称即地级单位(或直辖市)「九江市」;地级代码取自prefectures_geo.csv,https://www.gov.cn/zhengce/zhengceku/2022-04/02/content_5683190.htm
+剑川县,国务院批复成文日期2023年03月05日(国家文物局名录未列),国函〔2023〕24号,云南省,532900,大理白族自治州,是,"「剑川」为县级单位(县/县级市/区),今隶属大理白族自治州;隶属关系按现行行政区划(自知,未取得统计局区划代码表核对);地级代码取自prefectures_geo.csv",https://www.gov.cn/zhengce/zhengceku/2023-03/15/content_5746860.htm
+莆田市,国务院批复成文日期2023年09月30日(国家文物局名录未列),国函〔2023〕107号,福建省,350300,莆田市,否,名称即地级单位(或直辖市)「莆田市」;地级代码取自prefectures_geo.csv,https://www.gov.cn/zhengce/zhengceku/202310/content_6908136.htm
+兴化市,国务院批复成文日期2024年12月12日(国家文物局名录未列),国函〔2024〕189号,江苏省,321200,泰州市,是,"「兴化」为县级单位(县/县级市/区),今隶属泰州市;隶属关系按现行行政区划(自知,未取得统计局区划代码表核对);地级代码取自prefectures_geo.csv",https://www.gov.cn/zhengce/zhengceku/202412/content_6992787.htm
+芷江侗族自治县,国务院批复成文日期2026年01月26日(国家文物局名录未列),国函〔2026〕7号,湖南省,431200,怀化市,是,"「芷江」为县级单位(县/县级市/区),今隶属怀化市;隶属关系按现行行政区划(自知,未取得统计局区划代码表核对);地级代码取自prefectures_geo.csv",https://www.gov.cn/zhengce/zhengceku/202601/content_7056522.htm
+眉山市,国务院批复成文日期2026年03月16日(国家文物局名录未列),国函〔2026〕18号,四川省,511400,眉山市,否,名称即地级单位(或直辖市)「眉山市」;地级代码取自prefectures_geo.csv,https://www.gov.cn/zhengce/zhengceku/202603/content_7063205.htm
+潍坊市,国务院批复成文日期2026年07月21日(国家文物局名录未列),国函〔2026〕80号,山东省,370700,潍坊市,否,名称即地级单位(或直辖市)「潍坊市」;地级代码取自prefectures_geo.csv,https://www.gov.cn/zhengce/zhengceku/202607/content_7076509.htm
