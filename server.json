@@ -1,0 +1,10 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.ChinaCivAI/chinaciv",
+  "title": "ChinaCiv",
+  "description": "Official statistics for Chinese cities, each with year, unit and source link. CC BY 4.0.",
+  "version": "1.0.0",
+  "websiteUrl": "https://chinaciv.ai",
+  "repository": {"url": "https://github.com/ChinaCivAI/chinaciv", "source": "github"},
+  "remotes": [{"type": "streamable-http", "url": "https://chinaciv.ai/mcp"}]
+}
